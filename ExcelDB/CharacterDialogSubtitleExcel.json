@@ -19350,6 +19350,222 @@
         "DurationCN": 0
     },
     {
+        "LocalizeCVGroup": "CVGroup_UITitle_Idle1",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "蔚，蔚蓝档……案？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_CharacterGet_Idle1",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "我，我是狂猎艺术学院的樱井美代。\n虽，虽然不清楚为什么会被叫来……\n但还是请您多多关照。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle1",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "（有没有能坐下来写作的地方呢……）",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle2",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "使用打字机的话，动静会很大吧……",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle3",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "大家都好自由啊……\n和狂猎完全不一样。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle4",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "（老师……\n喜欢什么口味的咖啡呢？\n是哪种设定呢？）",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle5",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "入口在那里，撤退的话可以走这边……\n……我怎么在考虑这种事啊？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_WeaponGet_Idle1",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "如果说世间万物都能成为一本书的话……\n那我就把这个当成我的书吧。\n一本记录着老师与我的故事的……属于我们的书。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UITitle_Idle1",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "是Blue Archive！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_CharacterGet_Idle1",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "绝佳的选择呀，这位客人……哦不对，老师！\n……自我介绍有点晚了。\n我是狂猎艺术学院2年的若狭冬。请记住哦！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle1",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "哎，这不是个很好的商务洽谈场地嘛？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle2",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "安装屏幕的话，哪里比较好呢……",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle3",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "（这咖啡豆成色真不错，要不要进点货呢？）",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle4",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "话说……老师不来吗？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle5",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "（那，那个该不会是舍监队吧？\n怎么办？要逃跑吗？！）",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_WeaponGet_Idle1",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "这我总有一天会还的……！毕竟是生意嘛！\n所以……在那之前，都请留在我身边吧。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UITitle_Idle1",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "蔚蓝！档！案！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_CharacterGet_Idle1",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "我是薄叶律！\n请多多指教！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle1",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "要展示雕塑的话，放哪里好呢~",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle2",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "这里空气有点闷呢～\n要不要在那边的墙上开个洞呀？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle3",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "能不能用雕刻来表现咖啡的香气呢？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle4",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "有没有什么值得进口的东西呢~",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Cafe_Idle5",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "要是把这里的蛋糕拿回去，\n狂猎的大家应该都会喜欢的吧？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_WeaponGet_Idle1",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "哇啊啊……！我可想要这个了！\n谢谢你，老师！！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter1",
         "CharacterId": 10014,
         "Duration": 0,
@@ -49505,6 +49721,474 @@
         "Duration": 0,
         "Separate": false,
         "LocalizeKR": "辛苦了。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter1",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "欢迎回来，老师。\n正好我刚写完剧情大纲。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter2",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "见到老师，心里就舒服多了。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter3",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "刚来狂猎的时候，从没想过会做这种事……",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter4",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "情况好像变得挺复杂的呢。\n……但我还不能放弃。\n一定要写完结局。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter5",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "幸好顺利收尾了。\n……不过，以后我再也不想接这种委托了。\n呼呜……",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle1",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "嗯？是我打字机的声音有点吵吗……？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle2",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "我怎么会被卷进这种事情里呢……",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle3",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "您要一直那样盯着我看的话……\n也挺好的呢，呵呵。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle4",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "工作结束后，就来我们宿舍玩吧。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter1",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "您好！我是特殊交易部的业务主任，若狭冬！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter2",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "有什么需要的，都可以来问我。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter3",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "呵，呵，呵……这点小事我完全能对付！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter4",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "（怎么会这样？我做错什么了？这下完蛋了吧？是吧？真的完蛋了吧？！）",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter5",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "呵……呵呵……\n这种委托暂时还是别接了吧……",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle1",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "啊，是的，没错。\n我就是我们社团的门面。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle2",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "商务接洽、承接委托、服务顾客……\n嗯，这都是我的职责。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle3",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "当然，如果没有美代和小律的支持，\n我不过就是个艺术学院的普通学员罢了。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle4",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "……搞艺术，真的很不容易啊。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter1",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "快来，老师！在这里！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter2",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "总觉得好像发生了什么很复杂的事……\n唔，先试试看吧！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter3",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "还是第一次接这种委托……\n唔，不过小美代肯定会把作战计划安排得很帅气吧？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter4",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "我们，好像接了一份很奇怪又有意思的委托……？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter5",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "结束啦~嗯？可是大家为什么都瘫倒了？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle1",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "嗯？怎么了，老师？\n我脸上粘到石粉了吗？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle2",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "啊哈哈！\n你再一直戳我，我就要戳回去了哦？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle3",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "大，大家也不用这么严肃吧……",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle4",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "没关系！\n特殊交易部总会找到办法的！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventCardShop_Enter1",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "欢迎您，老师。\n请往这边走。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventCardShop_Enter2",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "请把手给我，老师。\n我们一起抽卡吧。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventCardShop_Enter3",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "结局很重要呢。\n别留遗憾，看完再走吧。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventCardShop_Idle1",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "嗯？牌有什么问题吗？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventCardShop_Idle2",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "您有想要的牌吗？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventCardShop_Prize3",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "这是……！\n连我都只在书里看到过的卡牌……！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventCardShop_Prize2",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "哇，老师，您运气真好！\n就顺着这个节奏，继续……！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventCardShop_Prize1",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "平凡有平凡的美学。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventCardShop_Prize0",
+        "CharacterId": 10127,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "别灰心，老师。\n不幸暗示着下一次幸运的来临。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventShop_Enter1",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "时间和库存都很充足。\n请随便逛吧。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventShop_Enter2",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "您有什么要找的东西吗？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventShop_Enter3",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "离打烊还有一点时间。\n您可以慢慢地逛。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventShop_Idle1",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "还有其他想要的？\n……不妨借一步说话吧。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventShop_Idle2",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "噗哈！再怎么戳我也不会打折的啦？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventShop_Buy1",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "眼光不错哦。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventShop_Buy2",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "这件商品我也有留意过呢。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventShop_Buy3",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "退换货会比较困难哦。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventShop_Buy4",
+        "CharacterId": 10128,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "很不错的选择。\n需要包起来吗？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventMission_Enter1",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "还有好多好多开心的事情等着我们呢，老师！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventMission_Enter2",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "没有什么是不可能的！\n虽然可能有点难！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventMission_Buy1",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "不愧是老师！好厉害！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventMission_Buy2",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "报酬收好了吗？\n一会儿可千万别忘了带走呀！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventMission_Idle1",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "嗯？还有什么想问的？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventMission_Idle2",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "虽然很累，但是很开心？\n嘿嘿，我也是哦，老师。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_UIEventMission_Interaction1",
+        "CharacterId": 20050,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "今天的工作就到这里了！",
         "LocalizeJP": "",
         "DurationCN": 0
     }

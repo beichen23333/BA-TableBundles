@@ -6624,6 +6624,132 @@
         "RewardParcelAmount": 70
     },
     {
+        "Id": 737,
+        "ShopCategoryType": 7.006492321624085e-45,
+        "ShopId": 5004730,
+        "PickupCharacterId": 10127,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10127,
+        "RewardParcelAmount": 70
+    },
+    {
+        "Id": 738,
+        "ShopCategoryType": 7.006492321624085e-45,
+        "ShopId": 5004740,
+        "PickupCharacterId": 10128,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10128,
+        "RewardParcelAmount": 70
+    },
+    {
+        "Id": 739,
+        "ShopCategoryType": 7.006492321624085e-45,
+        "ShopId": 5004750,
+        "PickupCharacterId": 10055,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10055,
+        "RewardParcelAmount": 70
+    },
+    {
+        "Id": 740,
+        "ShopCategoryType": 7.006492321624085e-45,
+        "ShopId": 5004760,
+        "PickupCharacterId": 10039,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10039,
+        "RewardParcelAmount": 70
+    },
+    {
+        "Id": 741,
+        "ShopCategoryType": 7.006492321624085e-45,
+        "ShopId": 5004780,
+        "PickupCharacterId": 20050,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 20050,
+        "RewardParcelAmount": 70
+    },
+    {
+        "Id": 742,
+        "ShopCategoryType": 2.6624670822171524e-44,
+        "ShopId": 5004790,
+        "PickupCharacterId": 10022,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10022,
+        "RewardParcelAmount": 70
+    },
+    {
+        "Id": 743,
+        "ShopCategoryType": 2.6624670822171524e-44,
+        "ShopId": 5004800,
+        "PickupCharacterId": 10023,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10023,
+        "RewardParcelAmount": 70
+    },
+    {
+        "Id": 744,
+        "ShopCategoryType": 1.6815581571897805e-44,
+        "ShopId": 1901130,
+        "PickupCharacterId": 10127,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10127,
+        "RewardParcelAmount": 70
+    },
+    {
+        "Id": 745,
+        "ShopCategoryType": 1.6815581571897805e-44,
+        "ShopId": 1901130,
+        "PickupCharacterId": 10128,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10128,
+        "RewardParcelAmount": 70
+    },
+    {
+        "Id": 746,
+        "ShopCategoryType": 1.6815581571897805e-44,
+        "ShopId": 1901130,
+        "PickupCharacterId": 10055,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10055,
+        "RewardParcelAmount": 70
+    },
+    {
+        "Id": 747,
+        "ShopCategoryType": 1.6815581571897805e-44,
+        "ShopId": 1901130,
+        "PickupCharacterId": 10039,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10039,
+        "RewardParcelAmount": 70
+    },
+    {
+        "Id": 748,
+        "ShopCategoryType": 1.6815581571897805e-44,
+        "ShopId": 1901140,
+        "PickupCharacterId": 20050,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 20050,
+        "RewardParcelAmount": 70
+    },
+    {
+        "Id": 749,
+        "ShopCategoryType": 1.6815581571897805e-44,
+        "ShopId": 1901140,
+        "PickupCharacterId": 10022,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10022,
+        "RewardParcelAmount": 70
+    },
+    {
+        "Id": 750,
+        "ShopCategoryType": 1.6815581571897805e-44,
+        "ShopId": 1901140,
+        "PickupCharacterId": 10023,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10023,
+        "RewardParcelAmount": 70
+    },
+    {
         "Id": 100000,
         "ShopCategoryType": 3.2229864679470793e-44,
         "ShopId": 7000000,
