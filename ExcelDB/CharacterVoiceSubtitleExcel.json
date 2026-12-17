@@ -59515,5 +59515,1166 @@
         "LocalizeKR": "好奇怪啊~\n为什么一看到老师，我的胸口就会有些难受呢？",
         "LocalizeJP": "",
         "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_CommonSkill",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "用爱与勇气，还有友情的力量！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_1",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "从进弹坡到弹膛。\n6条右旋的魔法！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_2",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "不会动摇的力量！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_3",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "这，就是我！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_1",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "Bolt Forward！Thermite Pink！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_2",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "正义的伙伴，在此！降临！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_3",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "锵啷啷——！啪！砰砰砰砰！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Formation_In_1",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "Thermite Pink，登场！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Formation_In_2",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "正义的魔法自警团，出动！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Formation_Select",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "宇泽玲纱！别名是~Thermite Pink！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_1",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "我真的可以收下这种东西吗……？\n谢谢您！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_2",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "我一定会借助老师给我的这份力量，成长起来的！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_3",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "我宇泽玲纱，会向着更高处前进！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_4",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "只要是为了老师，我！就算二段变身……\n不对，十七段变身都做得到！！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_1",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "羁绊的力量是很强大的！\n没错，毋庸置疑！是最强大的！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_2",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "英雄的强大虽然令人向往……\n不过……老师的温柔，我也同样很向往。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_3",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "老师不是经常夸奖我吗？\n这真的……让我非常开心！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_4",
+        "CharacterVoiceGroupId": 20051,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "和平和老师，我都要守护！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Buffed_1",
+        "CharacterVoiceGroupId": 40015,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "能量提升！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Defense_1",
+        "CharacterVoiceGroupId": 40015,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "轻松躲过！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Recovery_1",
+        "CharacterVoiceGroupId": 40015,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "恢复魔法，多谢了！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Summon_Retreat_02",
+        "CharacterVoiceGroupId": 40015,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "别，别以为这样就结束了哦——！！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_CommonSkill_2",
+        "CharacterVoiceGroupId": 40015,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "必杀魔法出击！会很痛哦~！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Summon_Retreat_01",
+        "CharacterVoiceGroupId": 40015,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "帅气退场！咻——！哒哒哒哒！！！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Buffed_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "感谢支援！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Covered_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "掩蔽！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Defense_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "请不要抵抗！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_In_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "Bolt Catch. Ther...Thermite White, 登场！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_In_2",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "魔法力量，装填完毕！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Move_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "希望不会太显眼……",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Move_2",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "前往下一个地点。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Recovery_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "是治愈之光，谢谢您！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_TacticalAction_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "前进！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Victory_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "对我来说，能坚守正义……就是回报。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Victory_2",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "守护他人的力量……原来我也拥有啊。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_CommonSkill",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "向前方施放魔法！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "这，这个怎么关掉啊？！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_2",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "要，要变身了吗？！咿，咿呀！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_3",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "友，友谊与爱！\n还，还有……火力？！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "发射照明弹！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_2",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "由我来照亮！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_3",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "魔，魔法之光！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Formation_In_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "下一个巡逻任务……是吧。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Formation_In_2",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "啊……是！请多多指教！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Formation_Select",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "这个高度的话，很有利于观察。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "谢谢您，老师……您……\n您那样看着我，我有点不好意思。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_2",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "感谢您见证我守护自己的正义。\n我一直……都很感激您。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_3",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "保护他人的力量……我一直渴望拥有。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_4",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "感谢您一直关注着我。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "谢谢您陪着我，老师。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_2",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "您能依靠我……\n能这样来见我，我真的很开心。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_3",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "幸福，原来并不遥远啊。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_4",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "如果您允许的话……\n我今后也想一直守护您。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Tactic_In_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "魔法巡逻，开始！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Tactic_In_2",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "现在开始执行任务……\n人，人太多了……！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Tactic_Victory_1",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "区域介绍完毕。\n继续执行任务。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Tactic_Victory_2",
+        "CharacterVoiceGroupId": 10129,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "已确保安全。\n老师，请指示。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Buffed_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "哎呀，谢谢你，老师！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Covered_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "大伙儿多开几枪啊！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Defense_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "头盔可不是装饰品！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_In_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "想试试看吗！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_In_2",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "排队上吧，没时间啦！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Move_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "闪开，闪开！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Move_2",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "快点搞定吧！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Recovery_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "哎呦！好险呐！谢谢你！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_TacticalAction_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "我去那边了！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Victory_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "下次把朋友们也带上啊！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Victory_2",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "哎呀，我们头盔团打得不错嘛！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_CommonSkill",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "给我咬！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "准备好了吗，头盔团！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_2",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "小的们，看好了！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_3",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "竟敢小看头盔团，有意思！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "上手投球！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_2",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "安打，砰！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_3",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "干脆利落地解决掉！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_4",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "上啊，小的们！！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_5",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "准备好了吗，头盔团！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_6",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "干掉他们！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_4",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "别挨揍，揍他们！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_5",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "别留情面，给我冲！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_6",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "相信队长吧！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Formation_In_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "哼~可以大闹一场是吧？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Formation_In_2",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "和你们站在同一边还真有点尴尬呢。\n啊哈，哈哈……",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Formation_Select",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "呃！放，放我下来！！\n周围还有人呢！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "这个？给我的？嗯……谢了！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_2",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "真的要给我吗？不许反悔哦！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_3",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "把我变得这么强，你想怎么样啊？\n以后变成什么样我可不管哦！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_4",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "呵呵，成长的感觉真不错♪",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "那个，我是问题儿童，你应该知道吧？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_2",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "别对我太亲近了，我有点不自在。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_3",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "已经好久没被当成学员看待了……真是的……",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_4",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "唉呀！被人看见怎么办！\n摸头杀待会儿再说！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Tactic_In_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "交给我吧！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Tactic_In_2",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "活动活动筋骨吧！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Tactic_Victory_1",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "就这点本事还敢嘚瑟！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Tactic_Victory_2",
+        "CharacterVoiceGroupId": 16018,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "什么嘛，完全就是弱鸡嘛？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Buffed_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "谢谢您，我会更努力的。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Covered_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "正在掩蔽，请求支援。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Defense_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "还差得远呢！",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_In_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "准备突破，请跟紧我。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_In_2",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "没问题的，请相信我。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Move_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "Clear.",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Move_2",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "前进。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Recovery_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "谢谢您，真是帮大忙了。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_TacticalAction_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "开始移动。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Victory_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "您满意吗，那太好了。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Battle_Victory_2",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "已完成压制，希望这样能解决。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_CommonSkill",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "这次能得多少分呢？老师。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "……大家，都在等着我呢。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_2",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "……毕竟，是工作啊。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_3",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "速战速决吧。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "重新装填。\n完毕。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_2",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "继续战斗。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_ExSkill_Level_3",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "开始压制射击。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Formation_In_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "好的，老师。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Formation_In_2",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "收到，我来准备。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Formation_Select",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "呜啊？！\n才，才没被吓到呢……真的没有。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "好神奇的感觉啊……\n这就是外界所说的“成长”吗。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_2",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "这算是切实体会到成长的感觉吗，\n原来我也可以像这样继续前进啊。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_3",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "我其实，很想要做出些改变。\n……能替我向其他孩子保密吗？",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Growup_4",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "“相信我，跟我来”……？\n哈啊……你这种自信到底是从哪儿来的呀？\n不过嘛……就这一次的话，倒也无妨。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "有些话要说出口还是会有些害羞的。\n我也总在苦恼要怎么表达才最好……\n但想来想去，还是简单直接一点最合适吧。\n能有老师在……真是太好了。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_2",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "其实我还没有百分百信任老师哦！\n不过……百分之九十五左右……还是有的……",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_3",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "您曾说过，\n无论是什么样的学员，对老师而言都很重要。\n一开始我不太能理解……\n但现在我好像能明白了。\n虽然，这让我觉得有些遗憾……",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Relationship_Up_4",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "您说，只要学员依赖老师就已经让您很高兴了……\n但我总觉得过意不去，或者说觉得这样还远远不够。\n没，没别的意思！\n只是，单纯觉得……滴水之恩应当涌泉相报，\n这才是阿里乌斯的作风。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Tactic_In_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "接下来，要去什么样的地方呢。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Tactic_In_2",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "原来如此，是这种感觉啊。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Tactic_Victory_1",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "这样的战斗可真过瘾。",
+        "LocalizeJP": "",
+        "DurationCN": 0
+    },
+    {
+        "LocalizeCVGroup": "CVGroup_Tactic_Victory_2",
+        "CharacterVoiceGroupId": 10130,
+        "Duration": 0,
+        "Separate": false,
+        "LocalizeKR": "这就是，“阿里乌斯式”的战斗。",
+        "LocalizeJP": "",
+        "DurationCN": 0
     }
 ]

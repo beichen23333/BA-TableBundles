@@ -165383,7 +165383,7 @@
         "DialogCategory": "UIEventLobby",
         "DialogCondition": "Enter",
         "DialogConditionDetail": "Day",
-        "DialogConditionDetailValue": 6,
+        "DialogConditionDetailValue": 3,
         "GroupId": 3,
         "DialogType": "Talk",
         "ActionName": "",
@@ -165412,7 +165412,7 @@
         "DialogCategory": "UIEventLobby",
         "DialogCondition": "Enter",
         "DialogConditionDetail": "Day",
-        "DialogConditionDetailValue": 6,
+        "DialogConditionDetailValue": 3,
         "GroupId": 3,
         "DialogType": "Talk",
         "ActionName": "",
@@ -165439,7 +165439,7 @@
         "DialogCategory": "UIEventLobby",
         "DialogCondition": "Enter",
         "DialogConditionDetail": "Day",
-        "DialogConditionDetailValue": 13,
+        "DialogConditionDetailValue": 5,
         "GroupId": 4,
         "DialogType": "Talk",
         "ActionName": "",
@@ -165468,7 +165468,7 @@
         "DialogCategory": "UIEventLobby",
         "DialogCondition": "Enter",
         "DialogConditionDetail": "Day",
-        "DialogConditionDetailValue": 13,
+        "DialogConditionDetailValue": 5,
         "GroupId": 4,
         "DialogType": "Talk",
         "ActionName": "",
@@ -165495,7 +165495,7 @@
         "DialogCategory": "UIEventLobby",
         "DialogCondition": "Enter",
         "DialogConditionDetail": "Day",
-        "DialogConditionDetailValue": 13,
+        "DialogConditionDetailValue": 5,
         "GroupId": 4,
         "DialogType": "Talk",
         "ActionName": "",
@@ -165524,7 +165524,7 @@
         "DialogCategory": "UIEventLobby",
         "DialogCondition": "Enter",
         "DialogConditionDetail": "Day",
-        "DialogConditionDetailValue": 13,
+        "DialogConditionDetailValue": 5,
         "GroupId": 4,
         "DialogType": "Talk",
         "ActionName": "",
@@ -166171,7 +166171,7 @@
         "DialogCategory": "UIEventLobby",
         "DialogCondition": "Enter",
         "DialogConditionDetail": "Day",
-        "DialogConditionDetailValue": 6,
+        "DialogConditionDetailValue": 3,
         "GroupId": 3,
         "DialogType": "Think",
         "ActionName": "",
@@ -166200,7 +166200,7 @@
         "DialogCategory": "UIEventLobby",
         "DialogCondition": "Enter",
         "DialogConditionDetail": "Day",
-        "DialogConditionDetailValue": 6,
+        "DialogConditionDetailValue": 3,
         "GroupId": 3,
         "DialogType": "Think",
         "ActionName": "",
@@ -166229,7 +166229,7 @@
         "DialogCategory": "UIEventLobby",
         "DialogCondition": "Enter",
         "DialogConditionDetail": "Day",
-        "DialogConditionDetailValue": 13,
+        "DialogConditionDetailValue": 5,
         "GroupId": 4,
         "DialogType": "Talk",
         "ActionName": "",
@@ -166258,7 +166258,7 @@
         "DialogCategory": "UIEventLobby",
         "DialogCondition": "Enter",
         "DialogConditionDetail": "Day",
-        "DialogConditionDetailValue": 13,
+        "DialogConditionDetailValue": 5,
         "GroupId": 4,
         "DialogType": "Talk",
         "ActionName": "",
@@ -166287,7 +166287,7 @@
         "DialogCategory": "UIEventLobby",
         "DialogCondition": "Enter",
         "DialogConditionDetail": "Day",
-        "DialogConditionDetailValue": 13,
+        "DialogConditionDetailValue": 5,
         "GroupId": 4,
         "DialogType": "Talk",
         "ActionName": "",
@@ -167149,7 +167149,7 @@
         "ActionName": "",
         "Duration": 3100,
         "AnimationName": "02",
-        "LocalizeKR": "本来是作为兑换券设计的……",
+        "LocalizeKR": "本来是作为\n兑换券设计的……",
         "LocalizeJP": "",
         "VoiceId": [
             2112017157
@@ -201618,7 +201618,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "16",
-        "LocalizeKR": "너, 너무 자세히 보면\n긴장하게 됩니다…….",
+        "LocalizeKR": "您，您看得太仔细的话，\n我会紧张的……",
         "LocalizeJP": "",
         "VoiceId": [
             3857357433
@@ -201647,7 +201647,7 @@
         "ActionName": "",
         "Duration": 3100,
         "AnimationName": "14",
-        "LocalizeKR": "어디까지나 잠입을\n위해서입니다.",
+        "LocalizeKR": "毕竟只是为\n潜入行动准备的。",
         "LocalizeJP": "",
         "VoiceId": [
             239621540
@@ -201659,7 +201659,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter2",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 3100
+        "DurationCN": 2350
     },
     {
         "CostumeUniqueId": 1900945001,
@@ -201676,7 +201676,7 @@
         "ActionName": "",
         "Duration": 2910,
         "AnimationName": "16",
-        "LocalizeKR": "예쁜 옷이라곤\n생각합니다만…….",
+        "LocalizeKR": "不过我觉得\n衣服挺漂亮的……",
         "LocalizeJP": "",
         "VoiceId": [],
         "CollectionVisible": false,
@@ -201686,7 +201686,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter2",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 2910
+        "DurationCN": 4550
     },
     {
         "CostumeUniqueId": 1900945001,
@@ -201703,7 +201703,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "15",
-        "LocalizeKR": "점점 더 관객분들이\n몰려드는 것\n같습니다만…….",
+        "LocalizeKR": "观众好像越来越多了……",
         "LocalizeJP": "",
         "VoiceId": [
             3954559904
@@ -201732,7 +201732,7 @@
         "ActionName": "",
         "Duration": 2420,
         "AnimationName": "03",
-        "LocalizeKR": "다들 좋아해\n주시는군요.",
+        "LocalizeKR": "大家都很喜欢呢。",
         "LocalizeJP": "",
         "VoiceId": [
             2596958504
@@ -201744,7 +201744,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter4",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 2420
+        "DurationCN": 2300
     },
     {
         "CostumeUniqueId": 1900945001,
@@ -201761,7 +201761,7 @@
         "ActionName": "",
         "Duration": 4400,
         "AnimationName": "11",
-        "LocalizeKR": "어떤 형태로건 도움이\n되어 다행입니다.",
+        "LocalizeKR": "无论是以哪种形式，\n只要能帮上忙就好。",
         "LocalizeJP": "",
         "VoiceId": [],
         "CollectionVisible": false,
@@ -201771,7 +201771,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter4",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 4400
+        "DurationCN": 4500
     },
     {
         "CostumeUniqueId": 1900945001,
@@ -201788,7 +201788,7 @@
         "ActionName": "",
         "Duration": 5150,
         "AnimationName": "02",
-        "LocalizeKR": "스스로 당당해질 수\n있게 되었습니다.",
+        "LocalizeKR": "我也变得更自信了。",
         "LocalizeJP": "",
         "VoiceId": [
             388864504
@@ -201800,7 +201800,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter5",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 5150
+        "DurationCN": 2100
     },
     {
         "CostumeUniqueId": 1900945001,
@@ -201817,7 +201817,7 @@
         "ActionName": "",
         "Duration": 2850,
         "AnimationName": "11",
-        "LocalizeKR": "감사합니다. 선생님.",
+        "LocalizeKR": "谢谢您。老师。",
         "LocalizeJP": "",
         "VoiceId": [],
         "CollectionVisible": false,
@@ -201827,7 +201827,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter5",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 2850
+        "DurationCN": 3300
     },
     {
         "CostumeUniqueId": 1900945001,
@@ -201844,7 +201844,7 @@
         "ActionName": "",
         "Duration": 4590,
         "AnimationName": "03",
-        "LocalizeKR": "잠입은 끝났습니다만,\n순찰은 계속됩니다.",
+        "LocalizeKR": "潜入结束了，\n但巡逻还会继续。",
         "LocalizeJP": "",
         "VoiceId": [
             1324288985
@@ -201856,7 +201856,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter5",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 4590
+        "DurationCN": 3200
     },
     {
         "CostumeUniqueId": 1900945001,
@@ -201873,7 +201873,7 @@
         "ActionName": "",
         "Duration": 3350,
         "AnimationName": "03",
-        "LocalizeKR": "앞으로도, 자주\n뵈었으면 좋겠습니다.",
+        "LocalizeKR": "希望以后也能常见到您。",
         "LocalizeJP": "",
         "VoiceId": [],
         "CollectionVisible": false,
@@ -201883,7 +201883,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter5",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 3350
+        "DurationCN": 2600
     },
     {
         "CostumeUniqueId": 1900945001,
@@ -201900,7 +201900,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "15",
-        "LocalizeKR": "잡아당기시면 안 됩니다!\n장식이 아닙니다!",
+        "LocalizeKR": "请不要拽！\n这不是装饰！",
         "LocalizeJP": "",
         "VoiceId": [
             84729304
@@ -201929,7 +201929,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "06",
-        "LocalizeKR": "6조 우선의\n마법으로, 으음……\n그리고…….",
+        "LocalizeKR": "6条右旋的魔法，\n唔……然后……",
         "LocalizeJP": "",
         "VoiceId": [
             2654765026
@@ -201958,7 +201958,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "04",
-        "LocalizeKR": "대사가 익숙하지 않아서\n외우기 어렵군요.",
+        "LocalizeKR": "台词不熟，\n好难记啊。",
         "LocalizeJP": "",
         "VoiceId": [
             4045719877
@@ -201987,7 +201987,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "15",
-        "LocalizeKR": "꺄악! 키, 키킥!!\n아, 아앗……!\n간지럽습니다…….!",
+        "LocalizeKR": "啊！呵，呵呵！！\n啊……！好痒……！",
         "LocalizeJP": "",
         "VoiceId": [
             3354129062
@@ -202016,7 +202016,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "16",
-        "LocalizeKR": "저는 간지럼에\n약합니다……!",
+        "LocalizeKR": "我很怕痒的……！",
         "LocalizeJP": "",
         "VoiceId": [
             4029544653
@@ -202045,7 +202045,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "유원지의 이 분위기.\n좋아합니다.",
+        "LocalizeKR": "游乐园的这种氛围，\n我很喜欢。",
         "LocalizeJP": "",
         "VoiceId": [
             3351724382
@@ -202074,7 +202074,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "11",
-        "LocalizeKR": "더없이……\n평화로워서요.",
+        "LocalizeKR": "因为实在是……\n太和平了。",
         "LocalizeJP": "",
         "VoiceId": [
             3497406101
@@ -202103,7 +202103,7 @@
         "ActionName": "",
         "Duration": 3710,
         "AnimationName": "03",
-        "LocalizeKR": "선생님!\n여기예요, 여기!",
+        "LocalizeKR": "老师！这里，这里！",
         "LocalizeJP": "",
         "VoiceId": [
             2600372588
@@ -202115,7 +202115,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter1",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 3710
+        "DurationCN": 2600
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -202132,7 +202132,7 @@
         "ActionName": "",
         "Duration": 5140,
         "AnimationName": "18",
-        "LocalizeKR": "후훗, 너무 빨라서\n놓치셨군요?",
+        "LocalizeKR": "呵呵，速度太快，\n您跟丢了吧？",
         "LocalizeJP": "",
         "VoiceId": [],
         "CollectionVisible": false,
@@ -202142,7 +202142,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter1",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 5140
+        "DurationCN": 4450
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -202159,7 +202159,7 @@
         "ActionName": "",
         "Duration": 3010,
         "AnimationName": "09",
-        "LocalizeKR": "자경단의\n슈퍼 매지컬 워리어!",
+        "LocalizeKR": "我是自警团的\n超级魔法战士！",
         "LocalizeJP": "",
         "VoiceId": [
             119296507
@@ -202171,7 +202171,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter2",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 3010
+        "DurationCN": 3200
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -202188,7 +202188,7 @@
         "ActionName": "",
         "Duration": 3480,
         "AnimationName": "10",
-        "LocalizeKR": "테르밋 핑크입니다!",
+        "LocalizeKR": "Thermite Pink！",
         "LocalizeJP": "",
         "VoiceId": [],
         "CollectionVisible": false,
@@ -202198,7 +202198,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter2",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 3480
+        "DurationCN": 3050
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -202215,7 +202215,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "09",
-        "LocalizeKR": "우와아!\n손님들이 엄청 많네요!",
+        "LocalizeKR": "唔哇啊！\n客人超级多诶！",
         "LocalizeJP": "",
         "VoiceId": [
             1542259399
@@ -202244,7 +202244,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "11",
-        "LocalizeKR": "후후후……아무도\n눈치채지 못한 것\n같네요…….",
+        "LocalizeKR": "呵呵呵……\n看来没有任何人\n察觉到……",
         "LocalizeJP": "",
         "VoiceId": [
             469042264
@@ -202273,7 +202273,7 @@
         "ActionName": "",
         "Duration": 3470,
         "AnimationName": "18",
-        "LocalizeKR": "평범한 제가,\n사실은 자경단의\n슈퍼 에이스이자,",
+        "LocalizeKR": "平凡的我，\n其实是自警团的\n超级王牌",
         "LocalizeJP": "",
         "VoiceId": [
             565012914
@@ -202285,7 +202285,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter4",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 3470
+        "DurationCN": 3650
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -202302,7 +202302,7 @@
         "ActionName": "",
         "Duration": 3000,
         "AnimationName": "18",
-        "LocalizeKR": "마법소녀라는\n사실을……!",
+        "LocalizeKR": "兼魔法少女\n这个事实……！",
         "LocalizeJP": "",
         "VoiceId": [],
         "CollectionVisible": false,
@@ -202312,7 +202312,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter4",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 3000
+        "DurationCN": 3050
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -202329,7 +202329,7 @@
         "ActionName": "",
         "Duration": 2490,
         "AnimationName": "02",
-        "LocalizeKR": "변신은 풀렸지만,",
+        "LocalizeKR": "虽然变身解除了，",
         "LocalizeJP": "",
         "VoiceId": [
             1010570696
@@ -202341,7 +202341,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter5",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 2490
+        "DurationCN": 1900
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -202358,7 +202358,7 @@
         "ActionName": "",
         "Duration": 3940,
         "AnimationName": "03",
-        "LocalizeKR": "마법은 끝이\n아니라구요! 에헤헤!",
+        "LocalizeKR": "但是魔法不会结束！\n诶嘿嘿！",
         "LocalizeJP": "",
         "VoiceId": [],
         "CollectionVisible": false,
@@ -202368,7 +202368,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Enter5",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 3940
+        "DurationCN": 3700
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -202385,7 +202385,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "09",
-        "LocalizeKR": "네! 테르밋 핑크입니다!\n우자와 레이사로도\n알려져 있죠!",
+        "LocalizeKR": "没错！\n我是Thermite Pink！！\n也叫宇泽玲纱！",
         "LocalizeJP": "",
         "VoiceId": [
             3604763270
@@ -202414,7 +202414,7 @@
         "ActionName": "",
         "Duration": 4170,
         "AnimationName": "18",
-        "LocalizeKR": "후훗, 계속 연습해 온\n변신 포즈를……",
+        "LocalizeKR": "呵呵，我一直练习的\n变身姿势……",
         "LocalizeJP": "",
         "VoiceId": [
             2528368034
@@ -202426,7 +202426,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle2",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 4170
+        "DurationCN": 3500
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -202443,7 +202443,7 @@
         "ActionName": "",
         "Duration": 2800,
         "AnimationName": "11",
-        "LocalizeKR": "여기서 보여드리죠!\n일단……",
+        "LocalizeKR": "就在这里展示给您看吧！\n首先……",
         "LocalizeJP": "",
         "VoiceId": [],
         "CollectionVisible": false,
@@ -202453,7 +202453,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle2",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 2800
+        "DurationCN": 3500
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -202470,7 +202470,7 @@
         "ActionName": "",
         "Duration": 1800,
         "AnimationName": "16",
-        "LocalizeKR": "히얏!?",
+        "LocalizeKR": "嘿呀？！",
         "LocalizeJP": "",
         "VoiceId": [],
         "CollectionVisible": false,
@@ -202480,7 +202480,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle2",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 1800
+        "DurationCN": 1050
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -202497,7 +202497,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "16",
-        "LocalizeKR": "바, 방금 아는\n사람하고 눈\n마주친 것 같은…….",
+        "LocalizeKR": "刚，刚才好像和\n认识的人对上眼了……",
         "LocalizeJP": "",
         "VoiceId": [
             838608927
@@ -202526,7 +202526,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "09",
-        "LocalizeKR": "이거요? 테르밋 핑크의\n마법봉입니다!",
+        "LocalizeKR": "这个吗？\n是Thermite Pink的\n魔法棒！",
         "LocalizeJP": "",
         "VoiceId": [
             2974227594
@@ -202555,7 +202555,7 @@
         "ActionName": "",
         "Duration": 3030,
         "AnimationName": "07",
-        "LocalizeKR": "공식 스틱은\n좀 비싸서……",
+        "LocalizeKR": "因为官方的\n魔法棒有点贵……",
         "LocalizeJP": "",
         "VoiceId": [
             1403826336
@@ -202567,7 +202567,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle3",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 3030
+        "DurationCN": 3100
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -202584,7 +202584,7 @@
         "ActionName": "",
         "Duration": 3800,
         "AnimationName": "03",
-        "LocalizeKR": "그래서, 집에 있는 걸\n꾸며봤습니다!",
+        "LocalizeKR": "所以就拿家里的\n东西自己装饰了一下！",
         "LocalizeJP": "",
         "VoiceId": [],
         "CollectionVisible": false,
@@ -202594,7 +202594,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventLobby_Idle3",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 3800
+        "DurationCN": 4000
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -202611,7 +202611,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "10",
-        "LocalizeKR": "테르밋 핑크! 변신!",
+        "LocalizeKR": "Thermite Pink！\n变身！",
         "LocalizeJP": "",
         "VoiceId": [
             3307361589
@@ -202640,7 +202640,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "10",
-        "LocalizeKR": "자! 평화를 지키러 가죠!",
+        "LocalizeKR": "来吧！\n去守护和平吧！",
         "LocalizeJP": "",
         "VoiceId": [
             3507304777
@@ -202669,7 +202669,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "04",
-        "LocalizeKR": "어, 어서 오세요.\n선생님…….",
+        "LocalizeKR": "欢，欢迎光临，老师……",
         "LocalizeJP": "",
         "VoiceId": [
             2296548740
@@ -202698,7 +202698,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "02",
-        "LocalizeKR": "필요하신 게\n있으신가요…….",
+        "LocalizeKR": "有什么需要的东西吗……？",
         "LocalizeJP": "",
         "VoiceId": [
             3061537727
@@ -202727,7 +202727,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "기억에 남는 순찰이었습니다.\n감사합니다.",
+        "LocalizeKR": "真是一次难忘的巡逻。\n谢谢您。",
         "LocalizeJP": "",
         "VoiceId": [
             446559598
@@ -202756,7 +202756,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "필요하신 물건을\n찾으시면 좋겠습니다.",
+        "LocalizeKR": "希望您能找到需要的东西。",
         "LocalizeJP": "",
         "VoiceId": [
             1220560865
@@ -202785,7 +202785,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "11",
-        "LocalizeKR": "편의점에서의\n일이 생각나네요.",
+        "LocalizeKR": "我想起便利店的事了。",
         "LocalizeJP": "",
         "VoiceId": [
             3097694947
@@ -202814,7 +202814,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "네, 이쪽이군요.",
+        "LocalizeKR": "好的，是这些是吧。",
         "LocalizeJP": "",
         "VoiceId": [
             2070308833
@@ -202843,7 +202843,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "13",
-        "LocalizeKR": "여기 있습니다.",
+        "LocalizeKR": "好的，给您。",
         "LocalizeJP": "",
         "VoiceId": [
             1098538391
@@ -202872,7 +202872,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "12",
-        "LocalizeKR": "항상 협력해 주셔서\n감사합니다.",
+        "LocalizeKR": "感谢您一直以来的帮助。",
         "LocalizeJP": "",
         "VoiceId": [
             2657057548
@@ -202901,7 +202901,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "10",
-        "LocalizeKR": "선생님께 도움이\n되길 바랍니다.",
+        "LocalizeKR": "希望能帮到老师。",
         "LocalizeJP": "",
         "VoiceId": [
             1632223908
@@ -202930,7 +202930,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "10",
-        "LocalizeKR": "슈루루-\n빠방빠밤!!!\n반짝!",
+        "LocalizeKR": "咻噜噜——\n噼里啪啦！！！闪亮！",
         "LocalizeJP": "",
         "VoiceId": [
             1241430653
@@ -202959,7 +202959,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "마법 장터에 어서 오세요-!",
+        "LocalizeKR": "欢迎来到魔法集市——！",
         "LocalizeJP": "",
         "VoiceId": [
             1607047841
@@ -202988,7 +202988,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "12",
-        "LocalizeKR": "반값 스티커는 없다구요!?\n여긴 슈퍼가 아니니깐요!",
+        "LocalizeKR": "没有半价贴纸哦！\n毕竟这里又不是超市嘛！",
         "LocalizeJP": "",
         "VoiceId": [
             1864242920
@@ -203017,7 +203017,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "15",
-        "LocalizeKR": "이 옷은 팔지 않습니다!\n여벌이 없거든요!",
+        "LocalizeKR": "啊，这套衣服是非卖品！\n因为只有一套！",
         "LocalizeJP": "",
         "VoiceId": [
             3465496355
@@ -203046,7 +203046,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "09",
-        "LocalizeKR": "기념품 가게 같아서 좋네요!",
+        "LocalizeKR": "像纪念品店一样，真好呀！",
         "LocalizeJP": "",
         "VoiceId": [
             857506849
@@ -203075,7 +203075,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "18",
-        "LocalizeKR": "거래……\n즉, 계약을 맺는 것!",
+        "LocalizeKR": "所谓交易……就是缔结契约！",
         "LocalizeJP": "",
         "VoiceId": [
             2116405066
@@ -203104,7 +203104,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "04",
-        "LocalizeKR": "이게 어른의 재력……!\n히어로 같아요!",
+        "LocalizeKR": "这就是大人的财力吗……！\n像英雄一样！",
         "LocalizeJP": "",
         "VoiceId": [
             565633075
@@ -203133,7 +203133,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "09",
-        "LocalizeKR": "왠지 마법 아이템 같네요!",
+        "LocalizeKR": "感觉像魔法道具一样呢！",
         "LocalizeJP": "",
         "VoiceId": [
             1078007608
@@ -203162,7 +203162,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "매지컬 쇼핑! 이군요!",
+        "LocalizeKR": "这就是……魔法购物！",
         "LocalizeJP": "",
         "VoiceId": [
             984402855
@@ -203191,7 +203191,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "02",
-        "LocalizeKR": "오래된 기계로군요.\n작동하는지는\n모르겠습니다만……?",
+        "LocalizeKR": "好旧的机器啊。\n不知道还能不能用了……",
         "LocalizeJP": "",
         "VoiceId": [
             1494092185
@@ -203220,7 +203220,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "08",
-        "LocalizeKR": "메달을 넣으면 작동하겠군요.",
+        "LocalizeKR": "把代币放进去\n就能启动了吧。",
         "LocalizeJP": "",
         "VoiceId": [
             481030491
@@ -203249,7 +203249,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "11",
-        "LocalizeKR": "레이사 씨, 즐기고 계신 것\n같아서 다행입니다.",
+        "LocalizeKR": "玲纱小姐玩得很开心，\n太好了。",
         "LocalizeJP": "",
         "VoiceId": [
             1010419211
@@ -203278,7 +203278,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "02",
-        "LocalizeKR": "희귀도가 높은?\n카드가 나오면 좋겠군요.",
+        "LocalizeKR": "要是能出稀有度高的\n卡牌就好了。",
         "LocalizeJP": "",
         "VoiceId": [
             2437232167
@@ -203307,7 +203307,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "폐장 시간이 되었군요.\n남은 메달이 있는지\n확인해 보시지요.",
+        "LocalizeKR": "闭园时间到了。\n确认一下还剩多少\n代币吧。",
         "LocalizeJP": "",
         "VoiceId": [
             1094913087
@@ -203336,7 +203336,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "04",
-        "LocalizeKR": "아까부터, 주변의\n시선이 느껴집니다만…….",
+        "LocalizeKR": "从刚才起，就感觉\n周围有视线盯着……",
         "LocalizeJP": "",
         "VoiceId": [
             2723025224
@@ -203365,7 +203365,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "15",
-        "LocalizeKR": "시선을 더 끌기 전에\n어서 뽑아보죠.",
+        "LocalizeKR": "趁还没有引起更多人的\n注意，快点抽吧。",
         "LocalizeJP": "",
         "VoiceId": [
             2160867515
@@ -203394,7 +203394,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "02",
-        "LocalizeKR": "무지개색이군요.\n좋은…… 건가요?",
+        "LocalizeKR": "是彩虹色呢。\n是……好东西吗？",
         "LocalizeJP": "",
         "VoiceId": [
             2457401137
@@ -203423,7 +203423,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "04",
-        "LocalizeKR": "분홍색…… 이군요.",
+        "LocalizeKR": "是……粉红色呢。",
         "LocalizeJP": "",
         "VoiceId": [
             1524172003
@@ -203452,7 +203452,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "금색이군요.",
+        "LocalizeKR": "是金色呢。",
         "LocalizeJP": "",
         "VoiceId": [
             4122156035
@@ -203481,7 +203481,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "푸른 하늘빛인가요.\n청량하네요.",
+        "LocalizeKR": "是天蓝色吗？\n好清爽呀。",
         "LocalizeJP": "",
         "VoiceId": [
             840238584
@@ -203510,7 +203510,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "04",
-        "LocalizeKR": "검은색……\n조금 불길하군요.",
+        "LocalizeKR": "黑色……\n有点不吉利呢。",
         "LocalizeJP": "",
         "VoiceId": [
             3019813128
@@ -203539,7 +203539,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "09",
-        "LocalizeKR": "와앗! 이건!\n카드 뽑기네요!\n엄청 오래간만입니다!",
+        "LocalizeKR": "哇啊！这个是！\n抽卡机耶！好久没见了！",
         "LocalizeJP": "",
         "VoiceId": [
             3638249580
@@ -203568,7 +203568,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "07",
-        "LocalizeKR": "메달을 넣어서,\n이렇게! 그르륵! 각!\n하면 됩니다!",
+        "LocalizeKR": "把代币放进去，然后这样！\n骨碌骨碌！咔！就可以了！",
         "LocalizeJP": "",
         "VoiceId": [
             1899520579
@@ -203597,7 +203597,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "02",
-        "LocalizeKR": "아직도 이런\n기계가 남아있었네요!",
+        "LocalizeKR": "这种机器居然还有呢！",
         "LocalizeJP": "",
         "VoiceId": [
             3849778924
@@ -203626,7 +203626,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "09",
-        "LocalizeKR": "자 선생님!\n어서 돌려보죠!",
+        "LocalizeKR": "来，老师！\n快转一下试试吧！",
         "LocalizeJP": "",
         "VoiceId": [
             1759637551
@@ -203655,7 +203655,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "자, 남은 메달 다-\n넣고 돌려보죠!",
+        "LocalizeKR": "来，把剩下的代币全——\n都放进去转转看吧！",
         "LocalizeJP": "",
         "VoiceId": [
             241616480
@@ -203684,7 +203684,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "18",
-        "LocalizeKR": "뭐가 나올까요!\n기대되네요!",
+        "LocalizeKR": "会出什么呢！\n好期待呀！",
         "LocalizeJP": "",
         "VoiceId": [
             4232898519
@@ -203713,7 +203713,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "15",
-        "LocalizeKR": "여기 정말 멋지네요!\n여기가 제 집이면\n좋을 텐데……!",
+        "LocalizeKR": "这里真的好棒呀！\n要是我家就好了……！",
         "LocalizeJP": "",
         "VoiceId": [
             764372389
@@ -203742,7 +203742,7 @@
         "ActionName": "",
         "Duration": 3900,
         "AnimationName": "17",
-        "LocalizeKR": "아앗!! 그건,\n울트라 레어!?",
+        "LocalizeKR": "啊啊！！\n那是，至尊稀有？！",
         "LocalizeJP": "",
         "VoiceId": [
             2502997885
@@ -203754,7 +203754,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventFortuneGachashop_Card_Luck4",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 3900
+        "DurationCN": 3700
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -203771,7 +203771,7 @@
         "ActionName": "",
         "Duration": 4990,
         "AnimationName": "04",
-        "LocalizeKR": "저도 딱 한 번밖에\n뽑아본 적 없어요,\n초 레어 카드라구요!",
+        "LocalizeKR": "连我也只抽到过一次，\n是超稀有卡！",
         "LocalizeJP": "",
         "VoiceId": [],
         "CollectionVisible": false,
@@ -203781,7 +203781,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventFortuneGachashop_Card_Luck4",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 4990
+        "DurationCN": 4850
     },
     {
         "CostumeUniqueId": 1900945101,
@@ -203798,7 +203798,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "11",
-        "LocalizeKR": "오옷! 슈퍼 레어입니다!\n은근히 보기 힘들어요!",
+        "LocalizeKR": "哦哦！是超级稀有！\n其实也挺难见到的！",
         "LocalizeJP": "",
         "VoiceId": [
             1106111248
@@ -203827,7 +203827,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "골드! 좋네요!\n반짝반짝합니다!",
+        "LocalizeKR": "金色！不错啊！\n亮闪闪的！",
         "LocalizeJP": "",
         "VoiceId": [
             3282906286
@@ -203856,7 +203856,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "16",
-        "LocalizeKR": "아앗, 아…….",
+        "LocalizeKR": "啊啊，啊……",
         "LocalizeJP": "",
         "VoiceId": [
             3971374488
@@ -203885,7 +203885,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "그건 꽝 카드네요!\n저도 실물은\n처음 봅니다!",
+        "LocalizeKR": "那是废卡呢！\n我也是第一次看到实物！",
         "LocalizeJP": "",
         "VoiceId": [
             3232005909
@@ -203914,7 +203914,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "02",
-        "LocalizeKR": "선생, 이게 뭔지 알아?",
+        "LocalizeKR": "老师，\n你知道这是什么吗？",
         "LocalizeJP": "",
         "VoiceId": [
             3094428332
@@ -203943,7 +203943,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "06",
-        "LocalizeKR": "……자판기 같기도 하고…….",
+        "LocalizeKR": "……有点像自动售货机……",
         "LocalizeJP": "",
         "VoiceId": [
             3585513378
@@ -203972,7 +203972,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "02",
-        "LocalizeKR": "전용 메달만\n사용할 수 있나 봐.",
+        "LocalizeKR": "好像只能用专门的硬币。",
         "LocalizeJP": "",
         "VoiceId": [
             2676827852
@@ -204001,7 +204001,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "뭐, 여기서 밖에\n못 쓸 테니……\n시험 삼아 한번 넣어보자.",
+        "LocalizeKR": "嗯，\n反正只能在这儿用……\n就试着投一个吧。",
         "LocalizeJP": "",
         "VoiceId": [
             2842377189
@@ -204030,7 +204030,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "09",
-        "LocalizeKR": "어라, 폐점 시간이네.\n남은 메달 다 쓰고 나가자.",
+        "LocalizeKR": "哎呀，要打烊了。\n把剩下的币全用了\n再走吧。",
         "LocalizeJP": "",
         "VoiceId": [
             2199132212
@@ -204059,7 +204059,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "04",
-        "LocalizeKR": "옆에 붙어있는 그림…….\n그 녀석들하고\n똑같은 옷이잖아?",
+        "LocalizeKR": "旁边贴的画……\n不是和那些家伙穿的\n一样吗？",
         "LocalizeJP": "",
         "VoiceId": [
             435399785
@@ -204088,7 +204088,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "06",
-        "LocalizeKR": "설마 안에서\n튀어나오는 건 아니겠지……?",
+        "LocalizeKR": "该不会从里面\n蹦出来吧……？",
         "LocalizeJP": "",
         "VoiceId": [
             1499312903
@@ -204117,7 +204117,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "04",
-        "LocalizeKR": "우와, 반짝반짝……\n이거 초레어라는 건가?",
+        "LocalizeKR": "哇，亮闪闪的……\n这难道是超稀有？",
         "LocalizeJP": "",
         "VoiceId": [
             2439295902
@@ -204146,7 +204146,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "02",
-        "LocalizeKR": "보기 힘든 녀석이네,\n레어한 건가?",
+        "LocalizeKR": "挺少见的呢，\n是稀有款吗？",
         "LocalizeJP": "",
         "VoiceId": [
             4104714629
@@ -204175,7 +204175,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "금색이네, 좋은 건가 봐!\n잔뜩 뽑아보자!",
+        "LocalizeKR": "哇，金色的呢，\n应该是好东西吧！\n多抽点出来！",
         "LocalizeJP": "",
         "VoiceId": [
             2346725602
@@ -204204,7 +204204,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "14",
-        "LocalizeKR": "끄응, 뭐가 좋고\n나쁜 건지……\n전혀 모르겠어.",
+        "LocalizeKR": "嗯……\n哪个好哪个坏……\n完全搞不懂。",
         "LocalizeJP": "",
         "VoiceId": [
             3254548851
@@ -204233,7 +204233,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "10",
-        "LocalizeKR": "어? 검은색이네?\n내가 좋아하는 색이야!",
+        "LocalizeKR": "哦，黑色的？\n是我喜欢的颜色！",
         "LocalizeJP": "",
         "VoiceId": [
             3623324852
@@ -204262,7 +204262,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "13",
-        "LocalizeKR": "헉, 헉…… 대체\n뭐 하는 녀석들이야?!",
+        "LocalizeKR": "呃，哈啊……\n这些家伙到底在干嘛呀？！",
         "LocalizeJP": "",
         "VoiceId": [
             779001621
@@ -204291,7 +204291,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "04",
-        "LocalizeKR": "마법소녀라고?\n진짜 마법은 아니겠지?!",
+        "LocalizeKR": "魔法少女？\n不会是真的魔法吧？！",
         "LocalizeJP": "",
         "VoiceId": [
             2456621393
@@ -204320,7 +204320,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "20",
-        "LocalizeKR": "뭐, 뭐 하는 거야!\n얼른 할 일이나 하라구!",
+        "LocalizeKR": "干，干嘛！赶紧干正事！",
         "LocalizeJP": "",
         "VoiceId": [
             4002904511
@@ -204349,7 +204349,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "22",
-        "LocalizeKR": "(선생은 사람이\n너무 좋은 게 탈이야.)",
+        "LocalizeKR": "（哎呀，\n老师人太好也是个问题。）",
         "LocalizeJP": "",
         "VoiceId": [
             465360638
@@ -204378,7 +204378,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "14",
-        "LocalizeKR": "있지, 모르는 것\n같아서 말해주는데.",
+        "LocalizeKR": "对了，看你好像不知道，\n告诉你一下。",
         "LocalizeJP": "",
         "VoiceId": [
             1383327082
@@ -204407,7 +204407,7 @@
         "ActionName": "",
         "Duration": 5700,
         "AnimationName": "06",
-        "LocalizeKR": "헬멧을 쓰다듬으면\n귀가 시끄러워.",
+        "LocalizeKR": "摸头盔的时候，耳朵会嗡嗡响。",
         "LocalizeJP": "",
         "VoiceId": [
             1763442233
@@ -204419,7 +204419,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventMission_Idle2",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 5700
+        "DurationCN": 3500
     },
     {
         "CostumeUniqueId": 1900945201,
@@ -204446,7 +204446,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventMission_Idle2",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 1520
+        "DurationCN": 600
     },
     {
         "CostumeUniqueId": 1900945201,
@@ -204463,7 +204463,7 @@
         "ActionName": "",
         "Duration": 4980,
         "AnimationName": "21",
-        "LocalizeKR": "조금만이야\n……정말이지.",
+        "LocalizeKR": "只能摸一小会儿哦……\n真是的。",
         "LocalizeJP": "",
         "VoiceId": [],
         "CollectionVisible": false,
@@ -204473,7 +204473,7 @@
         "ScenarioGroupId": 10049005,
         "LocalizeCVGroup": "CVGroup_UIEventMission_Idle2",
         "ScenarioCharacterShapes": "None_",
-        "DurationCN": 4980
+        "DurationCN": 4800
     },
     {
         "CostumeUniqueId": 1900945201,
@@ -204490,7 +204490,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "03",
-        "LocalizeKR": "그래, 이 정도는 되어야지!",
+        "LocalizeKR": "对嘛，这才像样！",
         "LocalizeJP": "",
         "VoiceId": [
             4137595453
@@ -204519,7 +204519,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "10",
-        "LocalizeKR": "대박이네, 이거지!",
+        "LocalizeKR": "太棒了，就是这样！",
         "LocalizeJP": "",
         "VoiceId": [
             1928239207
@@ -204548,7 +204548,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "10",
-        "LocalizeKR": "오늘치 끝! 간단했네!",
+        "LocalizeKR": "今天的任务搞定！\n轻轻松松！",
         "LocalizeJP": "",
         "VoiceId": [
             3287788086
@@ -204577,7 +204577,7 @@
         "ActionName": "",
         "Duration": 0,
         "AnimationName": "23",
-        "LocalizeKR": "이 정도는 쉽지!",
+        "LocalizeKR": "这种程度，小菜一碟！",
         "LocalizeJP": "",
         "VoiceId": [
             2809541053

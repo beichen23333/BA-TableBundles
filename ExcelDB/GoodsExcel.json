@@ -314003,6 +314003,330 @@
         ]
     },
     {
+        "Id": 1901088,
+        "Type": 1,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Item"
+        ],
+        "ConsumeParcelId": [
+            1901150
+        ],
+        "ConsumeParcelAmount": [
+            200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Character"
+        ],
+        "ParcelId": [
+            20051
+        ],
+        "ParcelAmount": [
+            1
+        ]
+    },
+    {
+        "Id": 1901089,
+        "Type": 1,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Item"
+        ],
+        "ConsumeParcelId": [
+            1901150
+        ],
+        "ConsumeParcelAmount": [
+            200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Character"
+        ],
+        "ParcelId": [
+            10129
+        ],
+        "ParcelAmount": [
+            1
+        ]
+    },
+    {
+        "Id": 1901090,
+        "Type": 1,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Item"
+        ],
+        "ConsumeParcelId": [
+            1901150
+        ],
+        "ConsumeParcelAmount": [
+            200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Character"
+        ],
+        "ParcelId": [
+            20040
+        ],
+        "ParcelAmount": [
+            1
+        ]
+    },
+    {
+        "Id": 1901091,
+        "Type": 1,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Item"
+        ],
+        "ConsumeParcelId": [
+            1901150
+        ],
+        "ConsumeParcelAmount": [
+            200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Character"
+        ],
+        "ParcelId": [
+            10107
+        ],
+        "ParcelAmount": [
+            1
+        ]
+    },
+    {
+        "Id": 1901092,
+        "Type": 1,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Item"
+        ],
+        "ConsumeParcelId": [
+            1901160
+        ],
+        "ConsumeParcelAmount": [
+            200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Character"
+        ],
+        "ParcelId": [
+            10130
+        ],
+        "ParcelAmount": [
+            1
+        ]
+    },
+    {
+        "Id": 1901093,
+        "Type": 1,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Item"
+        ],
+        "ConsumeParcelId": [
+            1901160
+        ],
+        "ConsumeParcelAmount": [
+            200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Character"
+        ],
+        "ParcelId": [
+            10073
+        ],
+        "ParcelAmount": [
+            1
+        ]
+    },
+    {
+        "Id": 1901094,
+        "Type": 1,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Item"
+        ],
+        "ConsumeParcelId": [
+            1901160
+        ],
+        "ConsumeParcelAmount": [
+            200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Character"
+        ],
+        "ParcelId": [
+            20028
+        ],
+        "ParcelAmount": [
+            1
+        ]
+    },
+    {
+        "Id": 1901095,
+        "Type": 1,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Item"
+        ],
+        "ConsumeParcelId": [
+            1901160
+        ],
+        "ConsumeParcelAmount": [
+            200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Character"
+        ],
+        "ParcelId": [
+            10103
+        ],
+        "ParcelAmount": [
+            1
+        ]
+    },
+    {
+        "Id": 1901096,
+        "Type": 1,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Item"
+        ],
+        "ConsumeParcelId": [
+            1901160
+        ],
+        "ConsumeParcelAmount": [
+            200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Character"
+        ],
+        "ParcelId": [
+            20038
+        ],
+        "ParcelAmount": [
+            1
+        ]
+    },
+    {
         "Id": 5000001,
         "Type": 2,
         "Rarity": "N",
@@ -356516,6 +356840,941 @@
             1901140,
             0,
             110030
+        ],
+        "ParcelAmount": [
+            10,
+            0,
+            9
+        ]
+    },
+    {
+        "Id": 5004811,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            120
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [
+            "NormalOnce"
+        ],
+        "ConsumeGachaTicketTypeAmount": [
+            1
+        ],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901150,
+            0
+        ],
+        "ParcelAmount": [
+            1,
+            0
+        ]
+    },
+    {
+        "Id": 5004812,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            1200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 101,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901150,
+            0,
+            50
+        ],
+        "ParcelAmount": [
+            10,
+            0,
+            9
+        ]
+    },
+    {
+        "Id": 5004821,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            120
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [
+            "NormalOnce"
+        ],
+        "ConsumeGachaTicketTypeAmount": [
+            1
+        ],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901150,
+            0
+        ],
+        "ParcelAmount": [
+            1,
+            0
+        ]
+    },
+    {
+        "Id": 5004822,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            1200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 101,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901150,
+            0,
+            100010
+        ],
+        "ParcelAmount": [
+            10,
+            0,
+            9
+        ]
+    },
+    {
+        "Id": 5004831,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            120
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [
+            "NormalOnce"
+        ],
+        "ConsumeGachaTicketTypeAmount": [
+            1
+        ],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901150,
+            0
+        ],
+        "ParcelAmount": [
+            1,
+            0
+        ]
+    },
+    {
+        "Id": 5004832,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            1200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 101,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901150,
+            0,
+            100030
+        ],
+        "ParcelAmount": [
+            10,
+            0,
+            9
+        ]
+    },
+    {
+        "Id": 5004841,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            120
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [
+            "NormalOnce"
+        ],
+        "ConsumeGachaTicketTypeAmount": [
+            1
+        ],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901150,
+            0
+        ],
+        "ParcelAmount": [
+            1,
+            0
+        ]
+    },
+    {
+        "Id": 5004842,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            1200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 101,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901150,
+            0,
+            100050
+        ],
+        "ParcelAmount": [
+            10,
+            0,
+            9
+        ]
+    },
+    {
+        "Id": 5004851,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            120
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [
+            "NormalOnce"
+        ],
+        "ConsumeGachaTicketTypeAmount": [
+            1
+        ],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901150,
+            0
+        ],
+        "ParcelAmount": [
+            1,
+            0
+        ]
+    },
+    {
+        "Id": 5004852,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            1200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 101,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901150,
+            0,
+            100070
+        ],
+        "ParcelAmount": [
+            10,
+            0,
+            9
+        ]
+    },
+    {
+        "Id": 5004861,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            120
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [
+            "NormalOnce"
+        ],
+        "ConsumeGachaTicketTypeAmount": [
+            1
+        ],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901160,
+            0
+        ],
+        "ParcelAmount": [
+            1,
+            0
+        ]
+    },
+    {
+        "Id": 5004862,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            1200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 101,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901160,
+            0,
+            60
+        ],
+        "ParcelAmount": [
+            10,
+            0,
+            9
+        ]
+    },
+    {
+        "Id": 5004871,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            120
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [
+            "NormalOnce"
+        ],
+        "ConsumeGachaTicketTypeAmount": [
+            1
+        ],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901160,
+            0
+        ],
+        "ParcelAmount": [
+            1,
+            0
+        ]
+    },
+    {
+        "Id": 5004872,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            1200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 101,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901160,
+            0,
+            100090
+        ],
+        "ParcelAmount": [
+            10,
+            0,
+            9
+        ]
+    },
+    {
+        "Id": 5004881,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            120
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [
+            "NormalOnce"
+        ],
+        "ConsumeGachaTicketTypeAmount": [
+            1
+        ],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901160,
+            0
+        ],
+        "ParcelAmount": [
+            1,
+            0
+        ]
+    },
+    {
+        "Id": 5004882,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            1200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 101,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901160,
+            0,
+            110010
+        ],
+        "ParcelAmount": [
+            10,
+            0,
+            9
+        ]
+    },
+    {
+        "Id": 5004891,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            120
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [
+            "NormalOnce"
+        ],
+        "ConsumeGachaTicketTypeAmount": [
+            1
+        ],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901160,
+            0
+        ],
+        "ParcelAmount": [
+            1,
+            0
+        ]
+    },
+    {
+        "Id": 5004892,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            1200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 101,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901160,
+            0,
+            110030
+        ],
+        "ParcelAmount": [
+            10,
+            0,
+            9
+        ]
+    },
+    {
+        "Id": 5004901,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            120
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [
+            "NormalOnce"
+        ],
+        "ConsumeGachaTicketTypeAmount": [
+            1
+        ],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901160,
+            0
+        ],
+        "ParcelAmount": [
+            1,
+            0
+        ]
+    },
+    {
+        "Id": 5004902,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            1200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 101,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901160,
+            0,
+            110050
+        ],
+        "ParcelAmount": [
+            10,
+            0,
+            9
+        ]
+    },
+    {
+        "Id": 5004911,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            120
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [
+            "NormalOnce"
+        ],
+        "ConsumeGachaTicketTypeAmount": [
+            1
+        ],
+        "CombinedGachaCostId": 0,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901160,
+            0
+        ],
+        "ParcelAmount": [
+            1,
+            0
+        ]
+    },
+    {
+        "Id": 5004912,
+        "Type": 2,
+        "Rarity": "N",
+        "IconPath": "",
+        "ConsumeParcelType": [
+            "Currency"
+        ],
+        "ConsumeParcelId": [
+            4
+        ],
+        "ConsumeParcelAmount": [
+            1200
+        ],
+        "ConsumeCondition": [
+            "And"
+        ],
+        "ConsumeGachaTicketType": [],
+        "ConsumeGachaTicketTypeAmount": [],
+        "CombinedGachaCostId": 101,
+        "ProductIdAOS": 0,
+        "ProductIdiOS": 0,
+        "ProductIdHarmony": 0,
+        "ConsumeExtraStep": [],
+        "ConsumeExtraAmount": [],
+        "State": 1,
+        "ParcelType": [
+            "Item",
+            "GachaGroup",
+            "GachaGroup"
+        ],
+        "ParcelId": [
+            1901160,
+            0,
+            110070
         ],
         "ParcelAmount": [
             10,

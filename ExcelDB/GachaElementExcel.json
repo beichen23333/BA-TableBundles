@@ -2376,6 +2376,39 @@
         "State": 1
     },
     {
+        "ID": 53000167,
+        "GachaGroupID": 53,
+        "ParcelType": "Character",
+        "ParcelID": 20050,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 53000168,
+        "GachaGroupID": 53,
+        "ParcelType": "Character",
+        "ParcelID": 20051,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 53000169,
+        "GachaGroupID": 53,
+        "ParcelType": "Character",
+        "ParcelID": 10129,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 61000000,
         "GachaGroupID": 61,
         "ParcelType": "Character",
@@ -2744,28 +2777,6 @@
         "ParcelType": "Character",
         "ParcelID": 13014,
         "Rarity": "SR",
-        "ParcelAmountMin": 1,
-        "ParcelAmountMax": 1,
-        "Prob": 1,
-        "State": 1
-    },
-    {
-        "ID": 63000028,
-        "GachaGroupID": 63,
-        "ParcelType": "Character",
-        "ParcelID": 10022,
-        "Rarity": "SSR",
-        "ParcelAmountMin": 1,
-        "ParcelAmountMax": 1,
-        "Prob": 1,
-        "State": 1
-    },
-    {
-        "ID": 63000029,
-        "GachaGroupID": 63,
-        "ParcelType": "Character",
-        "ParcelID": 10023,
-        "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
         "Prob": 1,
@@ -3238,6 +3249,28 @@
         "GachaGroupID": 63,
         "ParcelType": "Character",
         "ParcelID": 20027,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 63000098,
+        "GachaGroupID": 63,
+        "ParcelType": "Character",
+        "ParcelID": 10073,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 63000099,
+        "GachaGroupID": 63,
+        "ParcelType": "Character",
+        "ParcelID": 20028,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -3810,6 +3843,17 @@
         "GachaGroupID": 63,
         "ParcelType": "Character",
         "ParcelID": 20050,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 63000170,
+        "GachaGroupID": 63,
+        "ParcelType": "Character",
+        "ParcelID": 10130,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -16643,6 +16687,50 @@
         "State": 1
     },
     {
+        "ID": 12638,
+        "GachaGroupID": 153,
+        "ParcelType": "Furniture",
+        "ParcelID": 210364,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12639,
+        "GachaGroupID": 153,
+        "ParcelType": "Furniture",
+        "ParcelID": 210365,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12640,
+        "GachaGroupID": 153,
+        "ParcelType": "Furniture",
+        "ParcelID": 210366,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12665,
+        "GachaGroupID": 153,
+        "ParcelType": "Furniture",
+        "ParcelID": 210384,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 1175,
         "GachaGroupID": 160,
         "ParcelType": "Equipment",
@@ -23254,6 +23342,50 @@
         "State": 1
     },
     {
+        "ID": 12641,
+        "GachaGroupID": 353,
+        "ParcelType": "Furniture",
+        "ParcelID": 210364,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 2,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12642,
+        "GachaGroupID": 353,
+        "ParcelType": "Furniture",
+        "ParcelID": 210365,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 2,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12643,
+        "GachaGroupID": 353,
+        "ParcelType": "Furniture",
+        "ParcelID": 210366,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 2,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12666,
+        "GachaGroupID": 353,
+        "ParcelType": "Furniture",
+        "ParcelID": 210384,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 2,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 2293,
         "GachaGroupID": 362,
         "ParcelType": "Equipment",
@@ -24926,6 +25058,39 @@
         "State": 1
     },
     {
+        "ID": 12644,
+        "GachaGroupID": 370,
+        "ParcelType": "Item",
+        "ParcelID": 10115,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 3,
+        "ParcelAmountMax": 5,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12645,
+        "GachaGroupID": 370,
+        "ParcelType": "Item",
+        "ParcelID": 10116,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 3,
+        "ParcelAmountMax": 5,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12646,
+        "GachaGroupID": 370,
+        "ParcelType": "Item",
+        "ParcelID": 20044,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 3,
+        "ParcelAmountMax": 5,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 2367,
         "GachaGroupID": 371,
         "ParcelType": "Item",
@@ -26525,6 +26690,39 @@
         "GachaGroupID": 371,
         "ParcelType": "Item",
         "ParcelID": 20043,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 3,
+        "ParcelAmountMax": 5,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12647,
+        "GachaGroupID": 371,
+        "ParcelType": "Item",
+        "ParcelID": 10115,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 3,
+        "ParcelAmountMax": 5,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12648,
+        "GachaGroupID": 371,
+        "ParcelType": "Item",
+        "ParcelID": 10116,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 3,
+        "ParcelAmountMax": 5,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12649,
+        "GachaGroupID": 371,
+        "ParcelType": "Item",
+        "ParcelID": 20044,
         "Rarity": "SSR",
         "ParcelAmountMin": 3,
         "ParcelAmountMax": 5,
@@ -29150,6 +29348,28 @@
         "State": 1
     },
     {
+        "ID": 12650,
+        "GachaGroupID": 3105,
+        "ParcelType": "Item",
+        "ParcelID": 10115,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 5,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12651,
+        "GachaGroupID": 3105,
+        "ParcelType": "Item",
+        "ParcelID": 20044,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 5,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 2538,
         "GachaGroupID": 3106,
         "ParcelType": "Item",
@@ -29385,6 +29605,17 @@
         "GachaGroupID": 3108,
         "ParcelType": "Item",
         "ParcelID": 10048,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 5,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12652,
+        "GachaGroupID": 3108,
+        "ParcelType": "Item",
+        "ParcelID": 10116,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 5,
@@ -35017,6 +35248,50 @@
         "GachaGroupID": 2005,
         "ParcelType": "Furniture",
         "ParcelID": 22305,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 15,
+        "State": 1
+    },
+    {
+        "ID": 12653,
+        "GachaGroupID": 2005,
+        "ParcelType": "Furniture",
+        "ParcelID": 210364,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 15,
+        "State": 1
+    },
+    {
+        "ID": 12654,
+        "GachaGroupID": 2005,
+        "ParcelType": "Furniture",
+        "ParcelID": 210365,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 15,
+        "State": 1
+    },
+    {
+        "ID": 12655,
+        "GachaGroupID": 2005,
+        "ParcelType": "Furniture",
+        "ParcelID": 210366,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 15,
+        "State": 1
+    },
+    {
+        "ID": 12667,
+        "GachaGroupID": 2005,
+        "ParcelType": "Furniture",
+        "ParcelID": 210384,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -53449,10 +53724,43 @@
         "State": 1
     },
     {
+        "ID": 1000130167,
+        "GachaGroupID": 100013,
+        "ParcelType": "Character",
+        "ParcelID": 10127,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1000130168,
+        "GachaGroupID": 100013,
+        "ParcelType": "Character",
+        "ParcelID": 20050,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1000130169,
+        "GachaGroupID": 100013,
+        "ParcelType": "Character",
+        "ParcelID": 10129,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 1000230000,
         "GachaGroupID": 100023,
         "ParcelType": "Character",
-        "ParcelID": 10127,
+        "ParcelID": 20051,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -54857,10 +55165,43 @@
         "State": 1
     },
     {
+        "ID": 1000330166,
+        "GachaGroupID": 100033,
+        "ParcelType": "Character",
+        "ParcelID": 10128,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1000330167,
+        "GachaGroupID": 100033,
+        "ParcelType": "Character",
+        "ParcelID": 20050,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1000330168,
+        "GachaGroupID": 100033,
+        "ParcelType": "Character",
+        "ParcelID": 20051,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 1000430000,
         "GachaGroupID": 100043,
         "ParcelType": "Character",
-        "ParcelID": 10128,
+        "ParcelID": 10129,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -55495,6 +55836,17 @@
         "State": 1
     },
     {
+        "ID": 1000530074,
+        "GachaGroupID": 100053,
+        "ParcelType": "Character",
+        "ParcelID": 10055,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 1000530075,
         "GachaGroupID": 100053,
         "ParcelType": "Character",
@@ -56023,17 +56375,6 @@
         "State": 1
     },
     {
-        "ID": 1000530139,
-        "GachaGroupID": 100053,
-        "ParcelType": "Character",
-        "ParcelID": 20040,
-        "Rarity": "SSR",
-        "ParcelAmountMin": 1,
-        "ParcelAmountMax": 1,
-        "Prob": 1,
-        "State": 1
-    },
-    {
         "ID": 1000530140,
         "GachaGroupID": 100053,
         "ParcelType": "Character",
@@ -56265,10 +56606,43 @@
         "State": 1
     },
     {
+        "ID": 1000530167,
+        "GachaGroupID": 100053,
+        "ParcelType": "Character",
+        "ParcelID": 20050,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1000530168,
+        "GachaGroupID": 100053,
+        "ParcelType": "Character",
+        "ParcelID": 20051,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1000530169,
+        "GachaGroupID": 100053,
+        "ParcelType": "Character",
+        "ParcelID": 10129,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 1000630000,
         "GachaGroupID": 100063,
         "ParcelType": "Character",
-        "ParcelID": 10055,
+        "ParcelID": 20040,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -56709,6 +57083,17 @@
         "GachaGroupID": 100073,
         "ParcelType": "Character",
         "ParcelID": 20014,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1000730053,
+        "GachaGroupID": 100073,
+        "ParcelType": "Character",
+        "ParcelID": 10039,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -57442,17 +57827,6 @@
         "State": 1
     },
     {
-        "ID": 1000730140,
-        "GachaGroupID": 100073,
-        "ParcelType": "Character",
-        "ParcelID": 10107,
-        "Rarity": "SSR",
-        "ParcelAmountMin": 1,
-        "ParcelAmountMax": 1,
-        "Prob": 1,
-        "State": 1
-    },
-    {
         "ID": 1000730141,
         "GachaGroupID": 100073,
         "ParcelType": "Character",
@@ -57673,10 +58047,43 @@
         "State": 1
     },
     {
+        "ID": 1000730167,
+        "GachaGroupID": 100073,
+        "ParcelType": "Character",
+        "ParcelID": 20050,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1000730168,
+        "GachaGroupID": 100073,
+        "ParcelType": "Character",
+        "ParcelID": 20051,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1000730169,
+        "GachaGroupID": 100073,
+        "ParcelType": "Character",
+        "ParcelID": 10129,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 1000830000,
         "GachaGroupID": 100083,
         "ParcelType": "Character",
-        "ParcelID": 10039,
+        "ParcelID": 10107,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -58052,28 +58459,6 @@
         "ParcelType": "Character",
         "ParcelID": 13014,
         "Rarity": "SR",
-        "ParcelAmountMin": 1,
-        "ParcelAmountMax": 1,
-        "Prob": 1,
-        "State": 1
-    },
-    {
-        "ID": 1000930028,
-        "GachaGroupID": 100093,
-        "ParcelType": "Character",
-        "ParcelID": 10022,
-        "Rarity": "SSR",
-        "ParcelAmountMin": 1,
-        "ParcelAmountMax": 1,
-        "Prob": 1,
-        "State": 1
-    },
-    {
-        "ID": 1000930029,
-        "GachaGroupID": 100093,
-        "ParcelType": "Character",
-        "ParcelID": 10023,
-        "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
         "Prob": 1,
@@ -58546,6 +58931,28 @@
         "GachaGroupID": 100093,
         "ParcelType": "Character",
         "ParcelID": 20027,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1000930098,
+        "GachaGroupID": 100093,
+        "ParcelType": "Character",
+        "ParcelID": 10073,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1000930099,
+        "GachaGroupID": 100093,
+        "ParcelType": "Character",
+        "ParcelID": 20028,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -59114,10 +59521,21 @@
         "State": 1
     },
     {
+        "ID": 1000930167,
+        "GachaGroupID": 100093,
+        "ParcelType": "Character",
+        "ParcelID": 20050,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 1001030000,
         "GachaGroupID": 100103,
         "ParcelType": "Character",
-        "ParcelID": 20050,
+        "ParcelID": 10130,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -59493,17 +59911,6 @@
         "ParcelType": "Character",
         "ParcelID": 13014,
         "Rarity": "SR",
-        "ParcelAmountMin": 1,
-        "ParcelAmountMax": 1,
-        "Prob": 1,
-        "State": 1
-    },
-    {
-        "ID": 1100130028,
-        "GachaGroupID": 110013,
-        "ParcelType": "Character",
-        "ParcelID": 10023,
-        "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
         "Prob": 1,
@@ -59976,6 +60383,17 @@
         "GachaGroupID": 110013,
         "ParcelType": "Character",
         "ParcelID": 20027,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100130099,
+        "GachaGroupID": 110013,
+        "ParcelType": "Character",
+        "ParcelID": 20028,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -60555,10 +60973,21 @@
         "State": 1
     },
     {
+        "ID": 1100130170,
+        "GachaGroupID": 110013,
+        "ParcelType": "Character",
+        "ParcelID": 10130,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 1100230000,
         "GachaGroupID": 110023,
         "ParcelType": "Character",
-        "ParcelID": 10022,
+        "ParcelID": 10073,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -60934,17 +61363,6 @@
         "ParcelType": "Character",
         "ParcelID": 13014,
         "Rarity": "SR",
-        "ParcelAmountMin": 1,
-        "ParcelAmountMax": 1,
-        "Prob": 1,
-        "State": 1
-    },
-    {
-        "ID": 1100330028,
-        "GachaGroupID": 110033,
-        "ParcelType": "Character",
-        "ParcelID": 10022,
-        "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
         "Prob": 1,
@@ -61417,6 +61835,17 @@
         "GachaGroupID": 110033,
         "ParcelType": "Character",
         "ParcelID": 20027,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100330098,
+        "GachaGroupID": 110033,
+        "ParcelType": "Character",
+        "ParcelID": 10073,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -61996,10 +62425,21 @@
         "State": 1
     },
     {
+        "ID": 1100330170,
+        "GachaGroupID": 110033,
+        "ParcelType": "Character",
+        "ParcelID": 10130,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 1100430000,
         "GachaGroupID": 110043,
         "ParcelType": "Character",
-        "ParcelID": 10023,
+        "ParcelID": 20028,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -62821,6 +63261,17 @@
         "State": 1
     },
     {
+        "ID": 1100530095,
+        "GachaGroupID": 110053,
+        "ParcelType": "Character",
+        "ParcelID": 10071,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 1100530096,
         "GachaGroupID": 110053,
         "ParcelType": "Character",
@@ -62836,6 +63287,28 @@
         "GachaGroupID": 110053,
         "ParcelType": "Character",
         "ParcelID": 20027,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100530098,
+        "GachaGroupID": 110053,
+        "ParcelType": "Character",
+        "ParcelID": 10073,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100530099,
+        "GachaGroupID": 110053,
+        "ParcelType": "Character",
+        "ParcelID": 20028,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -63118,17 +63591,6 @@
         "State": 1
     },
     {
-        "ID": 1100530133,
-        "GachaGroupID": 110053,
-        "ParcelType": "Character",
-        "ParcelID": 10103,
-        "Rarity": "SSR",
-        "ParcelAmountMin": 1,
-        "ParcelAmountMax": 1,
-        "Prob": 1,
-        "State": 1
-    },
-    {
         "ID": 1100530134,
         "GachaGroupID": 110053,
         "ParcelType": "Character",
@@ -63349,10 +63811,87 @@
         "State": 1
     },
     {
+        "ID": 1100530162,
+        "GachaGroupID": 110053,
+        "ParcelType": "Character",
+        "ParcelID": 10125,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100530163,
+        "GachaGroupID": 110053,
+        "ParcelType": "Character",
+        "ParcelID": 10126,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100530164,
+        "GachaGroupID": 110053,
+        "ParcelType": "Character",
+        "ParcelID": 20049,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100530165,
+        "GachaGroupID": 110053,
+        "ParcelType": "Character",
+        "ParcelID": 10127,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100530166,
+        "GachaGroupID": 110053,
+        "ParcelType": "Character",
+        "ParcelID": 10128,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100530167,
+        "GachaGroupID": 110053,
+        "ParcelType": "Character",
+        "ParcelID": 20050,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100530170,
+        "GachaGroupID": 110053,
+        "ParcelType": "Character",
+        "ParcelID": 10130,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 1100630000,
         "GachaGroupID": 110063,
         "ParcelType": "Character",
-        "ParcelID": 10071,
+        "ParcelID": 10103,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -64185,10 +64724,43 @@
         "State": 1
     },
     {
+        "ID": 1100730096,
+        "GachaGroupID": 110073,
+        "ParcelType": "Character",
+        "ParcelID": 10072,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 1100730097,
         "GachaGroupID": 110073,
         "ParcelType": "Character",
         "ParcelID": 20027,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100730098,
+        "GachaGroupID": 110073,
+        "ParcelType": "Character",
+        "ParcelID": 10073,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100730099,
+        "GachaGroupID": 110073,
+        "ParcelType": "Character",
+        "ParcelID": 20028,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -64482,17 +65054,6 @@
         "State": 1
     },
     {
-        "ID": 1100730134,
-        "GachaGroupID": 110073,
-        "ParcelType": "Character",
-        "ParcelID": 20038,
-        "Rarity": "SSR",
-        "ParcelAmountMin": 1,
-        "ParcelAmountMax": 1,
-        "Prob": 1,
-        "State": 1
-    },
-    {
         "ID": 1100730135,
         "GachaGroupID": 110073,
         "ParcelType": "Character",
@@ -64702,10 +65263,87 @@
         "State": 1
     },
     {
+        "ID": 1100730162,
+        "GachaGroupID": 110073,
+        "ParcelType": "Character",
+        "ParcelID": 10125,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100730163,
+        "GachaGroupID": 110073,
+        "ParcelType": "Character",
+        "ParcelID": 10126,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100730164,
+        "GachaGroupID": 110073,
+        "ParcelType": "Character",
+        "ParcelID": 20049,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100730165,
+        "GachaGroupID": 110073,
+        "ParcelType": "Character",
+        "ParcelID": 10127,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100730166,
+        "GachaGroupID": 110073,
+        "ParcelType": "Character",
+        "ParcelID": 10128,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100730167,
+        "GachaGroupID": 110073,
+        "ParcelType": "Character",
+        "ParcelID": 20050,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 1100730170,
+        "GachaGroupID": 110073,
+        "ParcelType": "Character",
+        "ParcelID": 10130,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 1100830000,
         "GachaGroupID": 110083,
         "ParcelType": "Character",
-        "ParcelID": 10072,
+        "ParcelID": 20038,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -88268,6 +88906,50 @@
         "GachaGroupID": 210012,
         "ParcelType": "Furniture",
         "ParcelID": 210363,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12656,
+        "GachaGroupID": 210012,
+        "ParcelType": "Furniture",
+        "ParcelID": 210364,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12657,
+        "GachaGroupID": 210012,
+        "ParcelType": "Furniture",
+        "ParcelID": 210365,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12658,
+        "GachaGroupID": 210012,
+        "ParcelType": "Furniture",
+        "ParcelID": 210366,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12668,
+        "GachaGroupID": 210012,
+        "ParcelType": "Furniture",
+        "ParcelID": 210384,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,
@@ -154495,6 +155177,50 @@
         "State": 1
     },
     {
+        "ID": 12659,
+        "GachaGroupID": 801993,
+        "ParcelType": "Furniture",
+        "ParcelID": 210364,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12660,
+        "GachaGroupID": 801993,
+        "ParcelType": "Furniture",
+        "ParcelID": 210365,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12661,
+        "GachaGroupID": 801993,
+        "ParcelType": "Furniture",
+        "ParcelID": 210366,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12670,
+        "GachaGroupID": 801993,
+        "ParcelType": "Furniture",
+        "ParcelID": 210384,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
         "ID": 5154,
         "GachaGroupID": 801999,
         "ParcelType": "Furniture",
@@ -155335,6 +156061,50 @@
         "GachaGroupID": 801999,
         "ParcelType": "Furniture",
         "ParcelID": 210363,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12662,
+        "GachaGroupID": 801999,
+        "ParcelType": "Furniture",
+        "ParcelID": 210364,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12663,
+        "GachaGroupID": 801999,
+        "ParcelType": "Furniture",
+        "ParcelID": 210365,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12664,
+        "GachaGroupID": 801999,
+        "ParcelType": "Furniture",
+        "ParcelID": 210366,
+        "Rarity": "SSR",
+        "ParcelAmountMin": 1,
+        "ParcelAmountMax": 1,
+        "Prob": 1,
+        "State": 1
+    },
+    {
+        "ID": 12669,
+        "GachaGroupID": 801999,
+        "ParcelType": "Furniture",
+        "ParcelID": 210384,
         "Rarity": "SSR",
         "ParcelAmountMin": 1,
         "ParcelAmountMax": 1,

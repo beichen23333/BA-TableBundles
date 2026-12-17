@@ -223244,7 +223244,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님, 레이사입니다!",
+        "MessageKR": "老师，我是玲纱！",
         "MessageJP": ""
     },
     {
@@ -223260,7 +223260,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "용돈을 어떻게 써야 현명하게 쓸 수 있을까요?",
+        "MessageKR": "零花钱怎么花才算明智呢？",
         "MessageJP": ""
     },
     {
@@ -223276,7 +223276,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아무래도 계획적인 소비가 제일 좋지.",
+        "MessageKR": "不管怎么说，还是有计划地消费最好",
         "MessageJP": ""
     },
     {
@@ -223292,7 +223292,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "우선순위를 정해서 쓰는 게 좋아.",
+        "MessageKR": "最好先排好优先级再花",
         "MessageJP": ""
     },
     {
@@ -223308,7 +223308,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그렇군요!",
+        "MessageKR": "原来如此！",
         "MessageJP": ""
     },
     {
@@ -223324,7 +223324,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그러면 필요한 물건만 사야겠네요!",
+        "MessageKR": "那就只买需要的东西吧！",
         "MessageJP": ""
     },
     {
@@ -223340,7 +223340,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "레이사는 역시 이해가 빠르네!",
+        "MessageKR": "玲纱果然理解得很快呢！",
         "MessageJP": ""
     },
     {
@@ -223356,7 +223356,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "음핫핫",
+        "MessageKR": "嗯哈哈",
         "MessageJP": ""
     },
     {
@@ -223372,7 +223372,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그러면 이건 필요한 것일까요?",
+        "MessageKR": "那这个算是需要的东西吗？",
         "MessageJP": ""
     },
     {
@@ -223388,7 +223388,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "<마법리버 테르밋 핑크 프렌드쉽 퓨전 코스튬>",
+        "MessageKR": "【魔法HC Thermite Pink\n友谊融合服装】",
         "MessageJP": ""
     },
     {
@@ -223404,7 +223404,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "시가의 절반 가격으로 올라왔습니다!",
+        "MessageKR": "现在挂出来的价格只有市价的一半！",
         "MessageJP": ""
     },
     {
@@ -223420,7 +223420,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "시가의 절반?!",
+        "MessageKR": "市价的一半？！",
         "MessageJP": ""
     },
     {
@@ -223436,7 +223436,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "사실상 공짜 아니야?!",
+        "MessageKR": "这不跟白送差不多了吗？！",
         "MessageJP": ""
     },
     {
@@ -223452,7 +223452,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "역시 선생님께 여쭤보길 잘했습니다!",
+        "MessageKR": "果然问老师是问对了！",
         "MessageJP": ""
     },
     {
@@ -223468,7 +223468,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "매지컬- 현명한 소비!!!",
+        "MessageKR": "魔法般的——明智消费！！！",
         "MessageJP": ""
     },
     {
@@ -223484,7 +223484,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님, 레이사입니다.",
+        "MessageKR": "老师，我是玲纱",
         "MessageJP": ""
     },
     {
@@ -223500,7 +223500,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "잘 들어갔어?",
+        "MessageKR": "顺利到家了吗？",
         "MessageJP": ""
     },
     {
@@ -223516,7 +223516,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "넵, 덕분에 잘 들어가서 옷도 갈아입었습니다!",
+        "MessageKR": "嗯，多亏了您，我已经顺利回到家，也换好衣服了！",
         "MessageJP": ""
     },
     {
@@ -223532,7 +223532,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "외투는 세탁해서 돌려드리겠습니다!",
+        "MessageKR": "外套我会洗好还给您的！",
         "MessageJP": ""
     },
     {
@@ -223548,7 +223548,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "서두르지 않아도 오케이야!",
+        "MessageKR": "不用着急，没关系！",
         "MessageJP": ""
     },
     {
@@ -223564,7 +223564,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님은 항상 상냥하십니다!",
+        "MessageKR": "老师总是这么温柔！",
         "MessageJP": ""
     },
     {
@@ -223580,7 +223580,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "변신의 저주에 걸렸는데 풀어주셔서 감사합니다!",
+        "MessageKR": "中了变身的诅咒，还好有您帮我解除，真的谢谢您！",
         "MessageJP": ""
     },
     {
@@ -223596,7 +223596,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "우헤헤",
+        "MessageKR": "呜嘿嘿",
         "MessageJP": ""
     },
     {
@@ -223628,7 +223628,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "이게 뭐니?",
+        "MessageKR": "这是什么？",
         "MessageJP": ""
     },
     {
@@ -223644,7 +223644,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "헉",
+        "MessageKR": "啊！",
         "MessageJP": ""
     },
     {
@@ -223660,7 +223660,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아",
+        "MessageKR": "啊……",
         "MessageJP": ""
     },
     {
@@ -223676,7 +223676,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님 모모톡이었군요!!!!",
+        "MessageKR": "原来是老师的桃信啊！！！！",
         "MessageJP": ""
     },
     {
@@ -223692,7 +223692,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "자신에게 보내기로 보낸 줄 알았는데!!",
+        "MessageKR": "我还以为是发给自己了呢！！",
         "MessageJP": ""
     },
     {
@@ -223708,7 +223708,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "주말에 행사가 있어서 예약 번호를 저장해두려고",
+        "MessageKR": "周末有活动，想把预约号码存下来",
         "MessageJP": ""
     },
     {
@@ -223724,7 +223724,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그래서 제게 보낸 거였습니다.",
+        "MessageKR": "所以才想发给自己的",
         "MessageJP": ""
     },
     {
@@ -223740,7 +223740,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "오, 무슨 행사?",
+        "MessageKR": "哦，什么活动？",
         "MessageJP": ""
     },
     {
@@ -223756,7 +223756,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "별건 아니고, 마법소녀 온리전이라는 행사입니다.",
+        "MessageKR": "没什么，就是一个叫“魔法少女only”的活动",
         "MessageJP": ""
     },
     {
@@ -223772,7 +223772,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "마법소녀물만 잔뜩 모여서 굿즈도 팔고, 코스프레도 하고,",
+        "MessageKR": "全是魔法少女题材的作品聚在一起，卖周边，也会出cos……",
         "MessageJP": ""
     },
     {
@@ -223788,7 +223788,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그런 행사입니다!",
+        "MessageKR": "就是这样的活动！",
         "MessageJP": ""
     },
     {
@@ -223804,7 +223804,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "자경단이라면 순찰 한번 돌아야 할 것 같아서요!",
+        "MessageKR": "既然是自警团，我觉得应该去巡逻一圈！",
         "MessageJP": ""
     },
     {
@@ -223820,7 +223820,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "헉 나도 갈래!",
+        "MessageKR": "啊，我也想去！",
         "MessageJP": ""
     },
     {
@@ -223836,7 +223836,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아직 티켓 남아있어?",
+        "MessageKR": "还有票吗？",
         "MessageJP": ""
     },
     {
@@ -223852,7 +223852,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "!!",
+        "MessageKR": "！！",
         "MessageJP": ""
     },
     {
@@ -223868,7 +223868,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "물론입니다!",
+        "MessageKR": "当然！",
         "MessageJP": ""
     },
     {
@@ -223884,7 +223884,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님도 오시나요!",
+        "MessageKR": "老师也来吗！",
         "MessageJP": ""
     },
     {
@@ -223900,7 +223900,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "'간다'기보다는……",
+        "MessageKR": "与其说是“去”……",
         "MessageJP": ""
     },
     {
@@ -223916,7 +223916,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "'강림'이라 해다오.",
+        "MessageKR": "不如说是“降临”吧",
         "MessageJP": ""
     },
     {
@@ -223932,7 +223932,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "캬.",
+        "MessageKR": "哇",
         "MessageJP": ""
     },
     {
@@ -223948,7 +223948,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "좋습니다!!",
+        "MessageKR": "好的！！",
         "MessageJP": ""
     },
     {
@@ -223964,7 +223964,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "완전 무장으로 가겠습니다!!",
+        "MessageKR": "我会全副武装前往！！",
         "MessageJP": ""
     },
     {
@@ -223980,7 +223980,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님!",
+        "MessageKR": "老师！",
         "MessageJP": ""
     },
     {
@@ -223996,7 +223996,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "오늘 너무 즐거웠습니다!",
+        "MessageKR": "今天真的太开心了！",
         "MessageJP": ""
     },
     {
@@ -224012,7 +224012,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "제가 용기를 못 낼 때마다",
+        "MessageKR": "每当我鼓不起勇气的时候",
         "MessageJP": ""
     },
     {
@@ -224028,7 +224028,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "항상 도와주셔서 감사합니다!",
+        "MessageKR": "老师总是来帮我，谢谢您！",
         "MessageJP": ""
     },
     {
@@ -224044,7 +224044,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "레이사가 기쁘다면 얼마든지!",
+        "MessageKR": "只要玲纱开心就好！",
         "MessageJP": ""
     },
     {
@@ -224060,7 +224060,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "우헤",
+        "MessageKR": "呜嘿",
         "MessageJP": ""
     },
     {
@@ -224076,7 +224076,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다음에 또 뵙겠습니닷!",
+        "MessageKR": "下次再见啦！",
         "MessageJP": ""
     },
     {
@@ -224092,7 +224092,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님.",
+        "MessageKR": "老师",
         "MessageJP": ""
     },
     {
@@ -224108,7 +224108,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "'드레스코드'라는 것은 뭘까요?",
+        "MessageKR": "“着装规范”是什么意思呢？",
         "MessageJP": ""
     },
     {
@@ -224124,7 +224124,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "때와 장소에 맞게 옷을 입는 것 아닐까?",
+        "MessageKR": "不就是根据时间和场合穿合适的衣服吗？",
         "MessageJP": ""
     },
     {
@@ -224140,7 +224140,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그렇다면",
+        "MessageKR": "那么",
         "MessageJP": ""
     },
     {
@@ -224156,7 +224156,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "목적이 일치하는 옷은",
+        "MessageKR": "目的相符的衣服",
         "MessageJP": ""
     },
     {
@@ -224172,7 +224172,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "드레스코드가 맞는 옷일까요?",
+        "MessageKR": "算是符合着装规范的衣服吗？",
         "MessageJP": ""
     },
     {
@@ -224188,7 +224188,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그렇지 않을까?",
+        "MessageKR": "难道不是这样吗？",
         "MessageJP": ""
     },
     {
@@ -224204,7 +224204,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그렇군요.",
+        "MessageKR": "原来如此",
         "MessageJP": ""
     },
     {
@@ -224220,7 +224220,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "알겠습니다…….",
+        "MessageKR": "明白了……",
         "MessageJP": ""
     },
     {
@@ -224236,7 +224236,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "?",
+        "MessageKR": "？",
         "MessageJP": ""
     },
     {
@@ -224252,7 +224252,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "완벽했었는데!!",
+        "MessageKR": "明明很完美的！！",
         "MessageJP": ""
     },
     {
@@ -224268,7 +224268,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "마지막에 망쳤습니다!!",
+        "MessageKR": "最后搞砸了！！",
         "MessageJP": ""
     },
     {
@@ -224284,7 +224284,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그 정도는 괜찮지, 뭐!",
+        "MessageKR": "那点程度没关系啦！",
         "MessageJP": ""
     },
     {
@@ -224300,7 +224300,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "충분히 멋졌어!",
+        "MessageKR": "已经很棒了！",
         "MessageJP": ""
     },
     {
@@ -224316,7 +224316,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "퍼펙트하게 활약했어야 했는데",
+        "MessageKR": "本来应该完美发挥的",
         "MessageJP": ""
     },
     {
@@ -224332,7 +224332,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다음에는 기필코!!",
+        "MessageKR": "下次我一定要做到！！",
         "MessageJP": ""
     },
     {
@@ -224348,7 +224348,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "슈퍼- 퍼펙트하게 활약하겠습니다!",
+        "MessageKR": "要超——级完美地大显身手！",
         "MessageJP": ""
     },
     {
@@ -224364,7 +224364,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님, 레이사입니다.",
+        "MessageKR": "老师，我是玲纱",
         "MessageJP": ""
     },
     {
@@ -224380,7 +224380,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "혹시, 저번에 써주셨던 공구",
+        "MessageKR": "您上次用过的那个工具",
         "MessageJP": ""
     },
     {
@@ -224396,7 +224396,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아직도 있으신가요?",
+        "MessageKR": "还在吗？",
         "MessageJP": ""
     },
     {
@@ -224412,7 +224412,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "당연히 있지. 왜 그러니?",
+        "MessageKR": "当然还在啊。怎么了？",
         "MessageJP": ""
     },
     {
@@ -224428,7 +224428,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "한번 당한 일을 한 번 더 당하는 것은",
+        "MessageKR": "在同一个地方跌倒两次",
         "MessageJP": ""
     },
     {
@@ -224444,7 +224444,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "바보……겠지요…….",
+        "MessageKR": "是笨蛋……对吧……",
         "MessageJP": ""
     },
     {
@@ -224460,7 +224460,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "설마, 저번처럼……?",
+        "MessageKR": "该不会，又像上次那样……？",
         "MessageJP": ""
     },
     {
@@ -224476,7 +224476,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "또 지퍼가 고장 난 거야?",
+        "MessageKR": "又是拉链坏了吗？",
         "MessageJP": ""
     },
     {
@@ -224508,7 +224508,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "샬레로 찾아뵙겠습니다…….",
+        "MessageKR": "我会前往沙勒拜访您……",
         "MessageJP": ""
     },
     {
@@ -224524,7 +224524,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님!",
+        "MessageKR": "老师！",
         "MessageJP": ""
     },
     {
@@ -224540,7 +224540,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "이제 저는 더 이상 옷에 갇히지 않습니다!",
+        "MessageKR": "现在我不会再被衣服困住了！",
         "MessageJP": ""
     },
     {
@@ -224556,7 +224556,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "지퍼가 더 이상 고장 나지 않거든요!",
+        "MessageKR": "因为拉链再也不会坏了！",
         "MessageJP": ""
     },
     {
@@ -224572,7 +224572,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "무적 그 자체입니다!",
+        "MessageKR": "我简直就是无敌本身！",
         "MessageJP": ""
     },
     {
@@ -224588,7 +224588,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "오, 어떻게 고쳤는데?",
+        "MessageKR": "哦，你是怎么修好的？",
         "MessageJP": ""
     },
     {
@@ -224604,7 +224604,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "후후, 간단합니다.",
+        "MessageKR": "嘿嘿，很简单",
         "MessageJP": ""
     },
     {
@@ -224620,7 +224620,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "지퍼를 떼어내고 다 단추로 바꿨습니다!",
+        "MessageKR": "我把拉链拆掉，全都换成了纽扣！",
         "MessageJP": ""
     },
     {
@@ -224636,7 +224636,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그러면 혼자서 못 입는 거 아니야?",
+        "MessageKR": "那你不就没法自己穿了吗？",
         "MessageJP": ""
     },
     {
@@ -224652,7 +224652,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "어",
+        "MessageKR": "诶",
         "MessageJP": ""
     },
     {
@@ -224668,7 +224668,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "어??",
+        "MessageKR": "诶？？",
         "MessageJP": ""
     },
     {
@@ -224684,7 +224684,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "안녕하세요, 선생님. 스즈미입니다.",
+        "MessageKR": "您好，老师。我是铃美",
         "MessageJP": ""
     },
     {
@@ -224700,7 +224700,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "잘 지내시지요?",
+        "MessageKR": "您最近过得还好吗？",
         "MessageJP": ""
     },
     {
@@ -224716,7 +224716,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "안녕, 스즈미. 잘 지냈어?",
+        "MessageKR": "你好，铃美。最近过得怎么样？",
         "MessageJP": ""
     },
     {
@@ -224732,7 +224732,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "네. 덕분에 잘 지냈습니다.",
+        "MessageKR": "嗯，托您的福，我过得很好",
         "MessageJP": ""
     },
     {
@@ -224748,7 +224748,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다름이 아니라, 여쭤보고 싶은 게 있어서 연락드렸습니다.",
+        "MessageKR": "是这样，我有件事想请教您，所以联系了您",
         "MessageJP": ""
     },
     {
@@ -224764,7 +224764,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "샬레의 휴게시설은 몇 시까지 이용 가능한가요?",
+        "MessageKR": "请问沙勒的休息设施可以使用到几点呢？",
         "MessageJP": ""
     },
     {
@@ -224780,7 +224780,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "딱히 정해진 시간은 없어.",
+        "MessageKR": "没有特别固定的时间",
         "MessageJP": ""
     },
     {
@@ -224796,7 +224796,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "마음껏 써도 돼!",
+        "MessageKR": "随便用吧！",
         "MessageJP": ""
     },
     {
@@ -224812,7 +224812,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그렇군요.",
+        "MessageKR": "原来如此",
         "MessageJP": ""
     },
     {
@@ -224828,7 +224828,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "이용에 있어 주의할 사항이 있을까요?",
+        "MessageKR": "使用时有什么需要注意的事项吗？",
         "MessageJP": ""
     },
     {
@@ -224844,7 +224844,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "이용이 끝나면 소등하는 것 정도려나.",
+        "MessageKR": "大概就是用完后关灯就行了",
         "MessageJP": ""
     },
     {
@@ -224860,7 +224860,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "참고가 되었습니다.",
+        "MessageKR": "了解了",
         "MessageJP": ""
     },
     {
@@ -224876,7 +224876,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "감사합니다. 선생님.",
+        "MessageKR": "谢谢您，老师",
         "MessageJP": ""
     },
     {
@@ -224892,7 +224892,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님, 그.",
+        "MessageKR": "老师，那个……",
         "MessageJP": ""
     },
     {
@@ -224908,7 +224908,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다시 말씀드립니다만…….",
+        "MessageKR": "我再说一次……",
         "MessageJP": ""
     },
     {
@@ -224924,7 +224924,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "방금 보셨던 것은 제 개인적인 취향이 아닙니다!",
+        "MessageKR": "刚才您看到的，真的不是我的个人兴趣！",
         "MessageJP": ""
     },
     {
@@ -224940,7 +224940,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "난 취향인데!",
+        "MessageKR": "我倒觉得挺好的啊！",
         "MessageJP": ""
     },
     {
@@ -224956,7 +224956,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "ㄴㅀㅇ&23ㅂ어ㄹ",
+        "MessageKR": "sfgd&23q大家f",
         "MessageJP": ""
     },
     {
@@ -224972,7 +224972,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "죄송합니다.",
+        "MessageKR": "对不起",
         "MessageJP": ""
     },
     {
@@ -224988,7 +224988,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "휴대전화를 떨어뜨렸습니다.",
+        "MessageKR": "刚才手机掉了",
         "MessageJP": ""
     },
     {
@@ -225004,7 +225004,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "어디까지나 자경단 임무의 연장입니다!",
+        "MessageKR": "总之，这真的只是自警团任务的拓展！",
         "MessageJP": ""
     },
     {
@@ -225020,7 +225020,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "오해하지 말아 주세요!",
+        "MessageKR": "请不要误会！",
         "MessageJP": ""
     },
     {
@@ -225036,7 +225036,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "오케이!",
+        "MessageKR": "好的！",
         "MessageJP": ""
     },
     {
@@ -225052,7 +225052,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "……다른 이야기지만,",
+        "MessageKR": "……话说回来，",
         "MessageJP": ""
     },
     {
@@ -225068,7 +225068,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "칭찬해 주셔서, 감사합니다.",
+        "MessageKR": "刚才谢谢您夸我",
         "MessageJP": ""
     },
     {
@@ -225084,7 +225084,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다음에 뵙겠습니다.",
+        "MessageKR": "那，下次再见",
         "MessageJP": ""
     },
     {
@@ -225100,7 +225100,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님. 스즈미입니다.",
+        "MessageKR": "老师。我是铃美",
         "MessageJP": ""
     },
     {
@@ -225116,7 +225116,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다름이 아니라, 여쭤볼 게 있습니다.",
+        "MessageKR": "我有件事想请教您",
         "MessageJP": ""
     },
     {
@@ -225132,7 +225132,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "옷이 살짝 뜯어졌습니다만…….",
+        "MessageKR": "衣服……稍微扯破了一点",
         "MessageJP": ""
     },
     {
@@ -225148,7 +225148,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "혹시 선생님께서 자주 가시는 수선집이 있을까요?",
+        "MessageKR": "请问老师有经常去的裁缝店吗？",
         "MessageJP": ""
     },
     {
@@ -225164,7 +225164,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "샬레 근처에 수선집이 있어.",
+        "MessageKR": "沙勒附近有一家",
         "MessageJP": ""
     },
     {
@@ -225180,7 +225180,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "잘 가는 가게가 있어!",
+        "MessageKR": "我常去！",
         "MessageJP": ""
     },
     {
@@ -225196,7 +225196,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "감사합니다.",
+        "MessageKR": "谢谢",
         "MessageJP": ""
     },
     {
@@ -225212,7 +225212,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "이런 수선집은 역시 검증된 곳을 찾고 싶었습니다.",
+        "MessageKR": "这种裁缝店，还是想找可靠的、信得过的地方",
         "MessageJP": ""
     },
     {
@@ -225228,7 +225228,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다음에 뵐 수 있으면 좋겠습니다.",
+        "MessageKR": "希望下次还能见到您",
         "MessageJP": ""
     },
     {
@@ -225244,7 +225244,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님.",
+        "MessageKR": "老师",
         "MessageJP": ""
     },
     {
@@ -225260,7 +225260,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아까 찍으신 영상",
+        "MessageKR": "刚才拍的视频",
         "MessageJP": ""
     },
     {
@@ -225276,7 +225276,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아직 남아있나요?",
+        "MessageKR": "还留着吗？",
         "MessageJP": ""
     },
     {
@@ -225292,7 +225292,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "이제 지우려고 했는데, 무슨 일이니?",
+        "MessageKR": "我正准备删掉呢，怎么了？",
         "MessageJP": ""
     },
     {
@@ -225308,7 +225308,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "지우지 말까?",
+        "MessageKR": "要不……别删了？",
         "MessageJP": ""
     },
     {
@@ -225324,7 +225324,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아니, 그게 아닙니다!",
+        "MessageKR": "不，不是这个意思！",
         "MessageJP": ""
     },
     {
@@ -225340,7 +225340,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "당연히 지우셔야 하지만!!",
+        "MessageKR": "当然应该删掉！！",
         "MessageJP": ""
     },
     {
@@ -225356,7 +225356,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "혹시 그,",
+        "MessageKR": "那个，",
         "MessageJP": ""
     },
     {
@@ -225372,7 +225372,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "옷에 하자가 있나…… 싶어서.",
+        "MessageKR": "我在想衣服是不是有什么瑕疵……",
         "MessageJP": ""
     },
     {
@@ -225388,7 +225388,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "영상으로 찍힌 걸 보면 더 알아보기 좋을 듯합니다.",
+        "MessageKR": "如果能看一下视频，应该会看得更清楚",
         "MessageJP": ""
     },
     {
@@ -225404,7 +225404,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "네, 제가 볼 수 없는 부분도 잘 보일 테니까요.",
+        "MessageKR": "嗯，因为有些我自己看不到的地方，视频应该能看得很清楚",
         "MessageJP": ""
     },
     {
@@ -225420,7 +225420,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그 목적뿐입니다.",
+        "MessageKR": "只是这个目的而已",
         "MessageJP": ""
     },
     {
@@ -225436,7 +225436,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그러니, 아까 찍은 영상. 보내주시면 감사하겠습니다.",
+        "MessageKR": "所以……可以请您把刚才拍的视频发给我吗？拜托了",
         "MessageJP": ""
     },
     {
@@ -225452,7 +225452,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "물론, 보낸 다음엔 지워주셔야 합니다!",
+        "MessageKR": "当然，发给我之后请务必马上删掉！",
         "MessageJP": ""
     },
     {
@@ -225468,7 +225468,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "꼭입니다!",
+        "MessageKR": "一定要删掉！",
         "MessageJP": ""
     },
     {
@@ -225484,7 +225484,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님. 스즈미입니다.",
+        "MessageKR": "老师。我是铃美",
         "MessageJP": ""
     },
     {
@@ -225500,7 +225500,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "혹시 '동인 행사'라는 것을 잘 아시나요?",
+        "MessageKR": "请问您了解“同人活动”吗？",
         "MessageJP": ""
     },
     {
@@ -225516,7 +225516,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "거의 박사지 뭐.",
+        "MessageKR": "差不多是博士了",
         "MessageJP": ""
     },
     {
@@ -225532,7 +225532,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "거의 석사지 뭐.",
+        "MessageKR": "差不多算硕士吧",
         "MessageJP": ""
     },
     {
@@ -225548,7 +225548,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "네?",
+        "MessageKR": "啊？",
         "MessageJP": ""
     },
     {
@@ -225564,7 +225564,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "잘 아신다는 거군요.",
+        "MessageKR": "看来您很了解啊",
         "MessageJP": ""
     },
     {
@@ -225580,7 +225580,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다름이 아니라 자경단에 제보가 들어왔습니다.",
+        "MessageKR": "是这样的，自警团接到了一条举报",
         "MessageJP": ""
     },
     {
@@ -225596,7 +225596,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "불량배들이 행사를 방해해서 곤란하다고 합니다.",
+        "MessageKR": "说是有些不良少女在妨碍活动进行，挺麻烦的",
         "MessageJP": ""
     },
     {
@@ -225612,7 +225612,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그에 관해서 조언을 구하고자 합니다.",
+        "MessageKR": "关于这件事，想征求您的建议",
         "MessageJP": ""
     },
     {
@@ -225628,7 +225628,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "눈에 띄지 않는 게 좋겠네.",
+        "MessageKR": "最好不要引人注目",
         "MessageJP": ""
     },
     {
@@ -225644,7 +225644,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "현장과 어울리는 옷차림이 좋을 거야.",
+        "MessageKR": "穿跟现场氛围搭一点的衣服会比较好",
         "MessageJP": ""
     },
     {
@@ -225660,7 +225660,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그렇군요.",
+        "MessageKR": "原来如此",
         "MessageJP": ""
     },
     {
@@ -225676,7 +225676,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "참고가 되었습니다.",
+        "MessageKR": "了解了",
         "MessageJP": ""
     },
     {
@@ -225692,7 +225692,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "동인 행사면 나도 관심이 가는걸.",
+        "MessageKR": "既然是同人活动，我也挺感兴趣的",
         "MessageJP": ""
     },
     {
@@ -225708,7 +225708,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님도 오시겠습니까?",
+        "MessageKR": "老师也要来吗？",
         "MessageJP": ""
     },
     {
@@ -225724,7 +225724,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "도움이 될 거라고 생각합니다.",
+        "MessageKR": "那应该会有帮助",
         "MessageJP": ""
     },
     {
@@ -225740,7 +225740,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "감사합니다. 그럼 그때 뵙겠습니다.",
+        "MessageKR": "谢谢，那就到时候见啦",
         "MessageJP": ""
     },
     {
@@ -225756,7 +225756,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그, 중요한 건 아닙니다만.",
+        "MessageKR": "那，那个，倒不是什么重要的事……",
         "MessageJP": ""
     },
     {
@@ -225772,7 +225772,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "혹시, 제가 무서운 이미지인가요?",
+        "MessageKR": "我看起来很可怕吗？",
         "MessageJP": ""
     },
     {
@@ -225788,7 +225788,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아까의 제압을 할 때",
+        "MessageKR": "刚才制服她们的时候",
         "MessageJP": ""
     },
     {
@@ -225804,7 +225804,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "구경하시던 분들의 표정이, 뭔가…….",
+        "MessageKR": "围观的那些人的表情，总觉得……",
         "MessageJP": ""
     },
     {
@@ -225820,7 +225820,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "나는 멋있었다고 생각하는데,",
+        "MessageKR": "我倒觉得挺帅的，",
         "MessageJP": ""
     },
     {
@@ -225836,7 +225836,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다들 조금 놀라긴 했나 봐.",
+        "MessageKR": "大家可能是有点吓到了吧",
         "MessageJP": ""
     },
     {
@@ -225852,7 +225852,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그런가요……",
+        "MessageKR": "是这样吗……",
         "MessageJP": ""
     },
     {
@@ -225868,7 +225868,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그렇지만, 아까는 뾰족한 방법이 없었습니다.",
+        "MessageKR": "但是，刚才也没有别的办法",
         "MessageJP": ""
     },
     {
@@ -225884,7 +225884,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "안전핀을 다시 꽂으면 되는 거 아닐까?",
+        "MessageKR": "把安全销插回去不就行了吗？",
         "MessageJP": ""
     },
     {
@@ -225900,7 +225900,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아.",
+        "MessageKR": "啊",
         "MessageJP": ""
     },
     {
@@ -225916,7 +225916,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그런 방법이 있었군요.",
+        "MessageKR": "原来还有这种方法啊",
         "MessageJP": ""
     },
     {
@@ -225932,7 +225932,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다음에는 참고하도록 하겠습니다.",
+        "MessageKR": "下次我会注意的",
         "MessageJP": ""
     },
     {
@@ -225948,7 +225948,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님. 스즈미입니다.",
+        "MessageKR": "老师。我是铃美",
         "MessageJP": ""
     },
     {
@@ -225964,7 +225964,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "혹시, 주말에 바쁘신가요?",
+        "MessageKR": "请问，您周末忙吗？",
         "MessageJP": ""
     },
     {
@@ -225980,7 +225980,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "별다른 일정은 없단다.",
+        "MessageKR": "没什么特别的安排",
         "MessageJP": ""
     },
     {
@@ -225996,7 +225996,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그렇군요",
+        "MessageKR": "原来如此",
         "MessageJP": ""
     },
     {
@@ -226012,7 +226012,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "혹시 그러면 이번 주말에,",
+        "MessageKR": "那这周末，",
         "MessageJP": ""
     },
     {
@@ -226028,7 +226028,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "같이 유원지에 가주실 수 있을까요.",
+        "MessageKR": "能陪我一起去游乐园吗？",
         "MessageJP": ""
     },
     {
@@ -226044,7 +226044,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "오, 좋아!",
+        "MessageKR": "哦，好啊！",
         "MessageJP": ""
     },
     {
@@ -226060,7 +226060,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "감사합니다.",
+        "MessageKR": "谢谢",
         "MessageJP": ""
     },
     {
@@ -226076,7 +226076,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "갑작스러운 제안에도 늘 기쁘게 받아주셔서",
+        "MessageKR": "对我突然的提议，您也总是欣然接受",
         "MessageJP": ""
     },
     {
@@ -226092,7 +226092,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "항상 감사합니다.",
+        "MessageKR": "真的非常感谢您",
         "MessageJP": ""
     },
     {
@@ -226108,7 +226108,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님. 스즈미입니다.",
+        "MessageKR": "老师。我是铃美",
         "MessageJP": ""
     },
     {
@@ -226124,7 +226124,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "항상 제게 힘을 주셔서 감사합니다.",
+        "MessageKR": "感谢您一直给我力量",
         "MessageJP": ""
     },
     {
@@ -226140,7 +226140,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "특히, 요새 더 힘이 되었습니다.",
+        "MessageKR": "尤其是最近，您更是给了我很多力量",
         "MessageJP": ""
     },
     {
@@ -226156,7 +226156,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "…….",
+        "MessageKR": "……",
         "MessageJP": ""
     },
     {
@@ -226172,7 +226172,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "앞으로도 잘 부탁드립니다.",
+        "MessageKR": "今后也请您多多关照",
         "MessageJP": ""
     },
     {
@@ -226188,7 +226188,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "스즈미, 나야말로 잘 부탁해!",
+        "MessageKR": "铃美，我才要请你多多关照呢！",
         "MessageJP": ""
     },
     {
@@ -226204,7 +226204,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "앞으로도 지켜줄래? 테르밋 화이트!",
+        "MessageKR": "今后也请你继续守护我哦\nThermite White!",
         "MessageJP": ""
     },
     {
@@ -226220,7 +226220,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그건 어쩔 수 없이 한 역할극입니다!",
+        "MessageKR": "那是没办法才配合的角色扮演啦！",
         "MessageJP": ""
     },
     {
@@ -226236,7 +226236,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "…….",
+        "MessageKR": "……",
         "MessageJP": ""
     },
     {
@@ -226252,7 +226252,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "물론, 언제 어느 때라도",
+        "MessageKR": "当然，无论何时何地——",
         "MessageJP": ""
     },
     {
@@ -226268,7 +226268,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님은 제가 지켜드리겠습니다.",
+        "MessageKR": "我都会保护您的，老师",
         "MessageJP": ""
     },
     {
@@ -226284,7 +226284,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "……또 뵙겠습니다. 선생님.",
+        "MessageKR": "……我们下次再见，老师",
         "MessageJP": ""
     },
     {
@@ -226300,7 +226300,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "실례합니다.",
+        "MessageKR": "不好意思，打扰一下",
         "MessageJP": ""
     },
     {
@@ -226316,7 +226316,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "혹시, 샬레의 선생님 맞으실까요?",
+        "MessageKR": "请问，您是沙勒的老师吗？",
         "MessageJP": ""
     },
     {
@@ -226332,7 +226332,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "네? 맞는데요…….",
+        "MessageKR": "嗯？没错啊……",
         "MessageJP": ""
     },
     {
@@ -226348,7 +226348,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "라브니?",
+        "MessageKR": "兰舞吗？",
         "MessageJP": ""
     },
     {
@@ -226364,7 +226364,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "뭐야, 맞았네. 혹시나 다른 사람 연락처인가 해서.",
+        "MessageKR": "什么嘛，找对了啊。我还以为是别人的号呢",
         "MessageJP": ""
     },
     {
@@ -226380,7 +226380,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "공손한 라브……. 신선해!",
+        "MessageKR": "彬彬有礼的兰舞……真新鲜！",
         "MessageJP": ""
     },
     {
@@ -226396,7 +226396,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "스크린샷 찍어서 보관할래!",
+        "MessageKR": "我要截图保存起来！",
         "MessageJP": ""
     },
     {
@@ -226412,7 +226412,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "뭐야??",
+        "MessageKR": "什么鬼？？",
         "MessageJP": ""
     },
     {
@@ -226428,7 +226428,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "내가 그렇게 버릇없어 보여?",
+        "MessageKR": "我平时有那么没礼貌吗？",
         "MessageJP": ""
     },
     {
@@ -226444,7 +226444,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "최소한의 예의는 있다고!!",
+        "MessageKR": "最起码的礼貌我还是有的！！",
         "MessageJP": ""
     },
     {
@@ -226460,7 +226460,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아무튼.",
+        "MessageKR": "总之",
         "MessageJP": ""
     },
     {
@@ -226476,7 +226476,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "마침 샬레 앞을 지나가는데, 모모톡 저장해둔 게 생각났어.",
+        "MessageKR": "正好路过沙勒前面，突然想起存过老师的桃信",
         "MessageJP": ""
     },
     {
@@ -226492,7 +226492,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그래서 그냥 한번 확인차 연락해 봤어.",
+        "MessageKR": "所以就联系你确认一下",
         "MessageJP": ""
     },
     {
@@ -226508,7 +226508,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생은 바빠서 없을 수도 있겠지만, 생각이 나더라구.",
+        "MessageKR": "虽然老师可能忙，不在，不过既然突然想到了……",
         "MessageJP": ""
     },
     {
@@ -226524,7 +226524,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그럼 나중",
+        "MessageKR": "那就回头",
         "MessageJP": ""
     },
     {
@@ -226540,7 +226540,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "지금 현관에서 달려오는 거, 선생이야?",
+        "MessageKR": "现在从玄关跑过来的，是老师吗？",
         "MessageJP": ""
     },
     {
@@ -226556,7 +226556,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아니 잠ㄲ",
+        "MessageKR": "不是，等y",
         "MessageJP": ""
     },
     {
@@ -226572,7 +226572,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "샬레, 처음 들어가 봤는데 신기했어.",
+        "MessageKR": "我第一次进沙勒，感觉挺神奇的",
         "MessageJP": ""
     },
     {
@@ -226588,7 +226588,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "덕분에 좋은 구경했어.",
+        "MessageKR": "托你的福，很开心",
         "MessageJP": ""
     },
     {
@@ -226604,7 +226604,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "뭘 그런 거 가지고!",
+        "MessageKR": "这有什么好谢的！",
         "MessageJP": ""
     },
     {
@@ -226620,7 +226620,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "신기하네, 선생하고 친해질 거라곤 생각 못 했는데.",
+        "MessageKR": "真新奇啊，没想到会和老师变亲近",
         "MessageJP": ""
     },
     {
@@ -226636,7 +226636,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "…….",
+        "MessageKR": "……",
         "MessageJP": ""
     },
     {
@@ -226652,7 +226652,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아니, 친하단 말은 좀 호들갑인가.",
+        "MessageKR": "不对，说亲近是不是有点夸张了",
         "MessageJP": ""
     },
     {
@@ -226668,7 +226668,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "어쨌건, 오늘 즐거웠어.",
+        "MessageKR": "总之，今天很开心",
         "MessageJP": ""
     },
     {
@@ -226684,7 +226684,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "라브가 매일 놀러 오면 좋겠어!",
+        "MessageKR": "要是兰舞每天都来玩就好了！",
         "MessageJP": ""
     },
     {
@@ -226700,7 +226700,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "언제든지 찾아와!",
+        "MessageKR": "随时都可以来！",
         "MessageJP": ""
     },
     {
@@ -226716,7 +226716,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그런 속 좋은 말을 잘도 하네.",
+        "MessageKR": "这种漂亮话你说得还真顺溜",
         "MessageJP": ""
     },
     {
@@ -226732,7 +226732,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "음,",
+        "MessageKR": "嗯，",
         "MessageJP": ""
     },
     {
@@ -226748,7 +226748,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "진짜지?",
+        "MessageKR": "你说真的？",
         "MessageJP": ""
     },
     {
@@ -226764,7 +226764,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생, 시간 괜찮아?",
+        "MessageKR": "老师，有时间吗？",
         "MessageJP": ""
     },
     {
@@ -226780,7 +226780,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아, 바쁘면 어쩔 수 없구.",
+        "MessageKR": "啊，忙的话就没办法了",
         "MessageJP": ""
     },
     {
@@ -226796,7 +226796,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "라브, 안녕.",
+        "MessageKR": "兰舞，你好",
         "MessageJP": ""
     },
     {
@@ -226812,7 +226812,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "무슨 일이니?",
+        "MessageKR": "怎么了？",
         "MessageJP": ""
     },
     {
@@ -226828,7 +226828,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "뭐야, 오늘은 좀 차분하네.",
+        "MessageKR": "什么嘛，今天还挺沉稳的",
         "MessageJP": ""
     },
     {
@@ -226844,7 +226844,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "별건 아니고, 지금 지나가는데 선생님이 보였어서.",
+        "MessageKR": "没什么事，就是刚才路过的时候看见老师了",
         "MessageJP": ""
     },
     {
@@ -226860,7 +226860,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "좀 피곤해 보이던데, 요새 잠은 잘ㄹ",
+        "MessageKR": "看你有点累，最近睡得还h",
         "MessageJP": ""
     },
     {
@@ -226876,7 +226876,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "또 달려오는 거야?!!!",
+        "MessageKR": "又冲过来了吗？！！！",
         "MessageJP": ""
     },
     {
@@ -226892,7 +226892,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생.",
+        "MessageKR": "老师",
         "MessageJP": ""
     },
     {
@@ -226908,7 +226908,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "맨날 그런 식이야?",
+        "MessageKR": "你每次都是这样吗？",
         "MessageJP": ""
     },
     {
@@ -226924,7 +226924,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "장난으로 그런 말 하는 건 아니지?",
+        "MessageKR": "你那么说不是开玩笑吧？",
         "MessageJP": ""
     },
     {
@@ -226940,7 +226940,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "장난 아니야!",
+        "MessageKR": "不是开玩笑！",
         "MessageJP": ""
     },
     {
@@ -226956,7 +226956,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "항상 그렇게 생각하는걸?",
+        "MessageKR": "我一直都是这么想的啊！",
         "MessageJP": ""
     },
     {
@@ -226972,7 +226972,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "말을 말자 진짜.",
+        "MessageKR": "行了别说了",
         "MessageJP": ""
     },
     {
@@ -226988,7 +226988,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "우리 애들 앞에서는 그런 말 하지 마!",
+        "MessageKR": "在我们家孩子面前可别说那种话！",
         "MessageJP": ""
     },
     {
@@ -227004,7 +227004,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아",
+        "MessageKR": "啊……",
         "MessageJP": ""
     },
     {
@@ -227020,7 +227020,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다른 사람들 앞에서는 당연히 하지 말고!",
+        "MessageKR": "在别人面前当然更不许说！",
         "MessageJP": ""
     },
     {
@@ -227036,7 +227036,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아니 그러니까 내 말은",
+        "MessageKR": "不对，我的意思是",
         "MessageJP": ""
     },
     {
@@ -227052,7 +227052,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다른 애들한테 그런 말 하지 말란 게 아니라!",
+        "MessageKR": "不是说让你别对其他孩子说那种话！",
         "MessageJP": ""
     },
     {
@@ -227068,7 +227068,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "됐어!!!",
+        "MessageKR": "哎呀算了！！！",
         "MessageJP": ""
     },
     {
@@ -227084,7 +227084,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생. 나 라브인데.",
+        "MessageKR": "老师，我是兰舞",
         "MessageJP": ""
     },
     {
@@ -227100,7 +227100,7 @@
         "FeedbackTimeMillisec": 2500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "지금 어디든지 간에 뛰어오는 거 아니지?",
+        "MessageKR": "你现在不会是不管在哪儿都要跑过来吧？",
         "MessageJP": ""
     },
     {
@@ -227116,7 +227116,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "일단 뛰었는데…….",
+        "MessageKR": "我先跑起来了……",
         "MessageJP": ""
     },
     {
@@ -227132,7 +227132,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "진짜 바보야?",
+        "MessageKR": "你真是笨蛋吗？",
         "MessageJP": ""
     },
     {
@@ -227148,7 +227148,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다른 게 아니고, 블랙마켓에서 좋은 걸 찾았거든.",
+        "MessageKR": "是这样，我在地下市场找到个好东西",
         "MessageJP": ""
     },
     {
@@ -227164,7 +227164,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "위험한 그런 거 아니고, 진짜 유용한 거야.",
+        "MessageKR": "不是什么危险的东西，是真的很有用的东西",
         "MessageJP": ""
     },
     {
@@ -227180,7 +227180,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생한테 혹시 도움 될까 해서 알려주려고 하는데,",
+        "MessageKR": "我想着说不定会对老师有帮助，所以来告诉你一声，",
         "MessageJP": ""
     },
     {
@@ -227196,7 +227196,7 @@
         "FeedbackTimeMillisec": 2500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "?",
+        "MessageKR": "？",
         "MessageJP": ""
     },
     {
@@ -227212,7 +227212,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "또 뛰어오는 거야?",
+        "MessageKR": "又要跑过来了吗？",
         "MessageJP": ""
     },
     {
@@ -227228,7 +227228,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아니지?",
+        "MessageKR": "不是吧？",
         "MessageJP": ""
     },
     {
@@ -227244,7 +227244,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생??",
+        "MessageKR": "老师？？",
         "MessageJP": ""
     },
     {
@@ -227260,7 +227260,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생.",
+        "MessageKR": "老师",
         "MessageJP": ""
     },
     {
@@ -227276,7 +227276,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그 자판기 이상한가 봐.",
+        "MessageKR": "那台自动售货机好像有点问题",
         "MessageJP": ""
     },
     {
@@ -227292,7 +227292,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "난 분명 사과주스를 뽑았는데,",
+        "MessageKR": "我明明按的是苹果汁",
         "MessageJP": ""
     },
     {
@@ -227308,7 +227308,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "파인애플 같은 맛이 나네…….",
+        "MessageKR": "喝起来却有菠萝味……",
         "MessageJP": ""
     },
     {
@@ -227324,7 +227324,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "상했나? 선생은 괜찮아?",
+        "MessageKR": "难道是坏掉了吗？老师没事吧？",
         "MessageJP": ""
     },
     {
@@ -227340,7 +227340,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "배탈 안 났어?",
+        "MessageKR": "没闹肚子吧？",
         "MessageJP": ""
     },
     {
@@ -227356,7 +227356,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그러게, 내 파인애플주스는 사과 맛이 나던데.",
+        "MessageKR": "就是啊，我的菠萝汁尝起来倒有苹果味",
         "MessageJP": ""
     },
     {
@@ -227372,7 +227372,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그래? 이상하네.",
+        "MessageKR": "是吗？真奇怪",
         "MessageJP": ""
     },
     {
@@ -227388,7 +227388,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아.",
+        "MessageKR": "啊",
         "MessageJP": ""
     },
     {
@@ -227404,7 +227404,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생, 지금 한가해?",
+        "MessageKR": "老师，现在有空吗？",
         "MessageJP": ""
     },
     {
@@ -227420,7 +227420,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "한가하지 않아도 나와!",
+        "MessageKR": "就算没空也出来！",
         "MessageJP": ""
     },
     {
@@ -227436,7 +227436,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "엥? 왜?",
+        "MessageKR": "诶？为什么？",
         "MessageJP": ""
     },
     {
@@ -227452,7 +227452,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "왜냐니, 그냥 산책 좀 같이하자는 건데.",
+        "MessageKR": "别问为什么，就是约你出来一起走走嘛",
         "MessageJP": ""
     },
     {
@@ -227468,7 +227468,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "마침 근처 지나고 있어서 생각났거든.",
+        "MessageKR": "正好路过附近就想起你了",
         "MessageJP": ""
     },
     {
@@ -227484,7 +227484,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아, 설마 바빠?",
+        "MessageKR": "啊，不会是真忙得抽不开身吧？",
         "MessageJP": ""
     },
     {
@@ -227500,7 +227500,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "진짜 바쁘면 안 나와도 돼, 위에 말은 농담이야.",
+        "MessageKR": "真的忙就不用出来了，上面那句是开玩笑的",
         "MessageJP": ""
     },
     {
@@ -227516,7 +227516,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "방금 일 다 없어졌어.",
+        "MessageKR": "刚才的事都处理完了",
         "MessageJP": ""
     },
     {
@@ -227532,7 +227532,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "오늘 처리할 서류, 다 먹어버렸어.",
+        "MessageKR": "今天要处理的文件，我全吃掉了",
         "MessageJP": ""
     },
     {
@@ -227548,7 +227548,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생, 어른 맞아?!",
+        "MessageKR": "老师，你真的是大人吗？！",
         "MessageJP": ""
     },
     {
@@ -227564,7 +227564,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그러면 진짜 나올 수 있는 거야?",
+        "MessageKR": "那现在真的能出来吗？",
         "MessageJP": ""
     },
     {
@@ -227580,7 +227580,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "어…… 밑에서 기다린다?",
+        "MessageKR": "呃……那我在楼下等你哦",
         "MessageJP": ""
     },
     {
@@ -227596,7 +227596,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "뛰지 마!! 걸어서 와!!",
+        "MessageKR": "别跑！！慢慢走过来！！",
         "MessageJP": ""
     },
     {
@@ -227612,7 +227612,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아니 또 뛰어오네",
+        "MessageKR": "哎，又跑过来了",
         "MessageJP": ""
     },
     {
@@ -227628,7 +227628,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "검색해 봤거든?!",
+        "MessageKR": "我查过了！",
         "MessageJP": ""
     },
     {
@@ -227644,7 +227644,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "하수도가 아니라 우수관이라잖아!!",
+        "MessageKR": "那根本不是下水道，是雨水管！！",
         "MessageJP": ""
     },
     {
@@ -227660,7 +227660,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "빗물! 빗물이 모인 거라잖아!!",
+        "MessageKR": "雨水！那是积起来的雨水啊！！",
         "MessageJP": ""
     },
     {
@@ -227676,7 +227676,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "더러운 물 아니야!!",
+        "MessageKR": "不是脏水！！",
         "MessageJP": ""
     },
     {
@@ -227692,7 +227692,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아니 난 딱히 뭐라 하진 않았는데…….",
+        "MessageKR": "我也没说什么啊……",
         "MessageJP": ""
     },
     {
@@ -227708,7 +227708,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "기왕 좋은 일 했는데 김새게 진짜!!",
+        "MessageKR": "本来做了件好事，你非要弄得这么膈应！！",
         "MessageJP": ""
     },
     {
@@ -227724,7 +227724,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "좋은 일 하는 라브는 엄청 멋있었어!",
+        "MessageKR": "做好事的兰舞超级帅气！",
         "MessageJP": ""
     },
     {
@@ -227740,7 +227740,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "정 신경 쓰이면 나도 하수도에 퐁당, 하고 들어갈게!",
+        "MessageKR": "要是你真的这么介意，我也咕咚一声跳进下水道吧！",
         "MessageJP": ""
     },
     {
@@ -227756,7 +227756,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "신성한 퐁당을 그런데 쓰지 마!!",
+        "MessageKR": "不要把神圣的咕咚用在那种地方啊！！",
         "MessageJP": ""
     },
     {
@@ -227772,7 +227772,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그리고, 하수도 아니라니까!",
+        "MessageKR": "还有，都说了不是下水道！",
         "MessageJP": ""
     },
     {
@@ -227788,7 +227788,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "멋있다는 건 고마운데!",
+        "MessageKR": "说我帅倒是谢谢啦！",
         "MessageJP": ""
     },
     {
@@ -227804,7 +227804,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "…….",
+        "MessageKR": "……",
         "MessageJP": ""
     },
     {
@@ -227820,7 +227820,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아, 그렇다고 다른 애들한테 오늘 본 거 말하면 안 된다?",
+        "MessageKR": "啊，不过今天的事不能告诉其他人，明白吗？",
         "MessageJP": ""
     },
     {
@@ -227836,7 +227836,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "알겠지?!",
+        "MessageKR": "明白了吧？！",
         "MessageJP": ""
     },
     {
@@ -227852,7 +227852,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "확인차 연락드립니다",
+        "MessageKR": "联系您是为了确认一下",
         "MessageJP": ""
     },
     {
@@ -227868,7 +227868,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "이 번호",
+        "MessageKR": "这个号码",
         "MessageJP": ""
     },
     {
@@ -227884,7 +227884,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님 번호 맞는 거죠?",
+        "MessageKR": "是老师的，对吧？",
         "MessageJP": ""
     },
     {
@@ -227900,7 +227900,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "맞답니다. 스바루 학생.",
+        "MessageKR": "没错，昴学员",
         "MessageJP": ""
     },
     {
@@ -227916,7 +227916,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다행이네요",
+        "MessageKR": "那就好",
         "MessageJP": ""
     },
     {
@@ -227932,7 +227932,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다음은 현황 보고입니다",
+        "MessageKR": "下面汇报目前情况",
         "MessageJP": ""
     },
     {
@@ -227948,7 +227948,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "어쩌다 보니",
+        "MessageKR": "也不知怎么的",
         "MessageJP": ""
     },
     {
@@ -227964,7 +227964,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아리우스의 순찰을 맡게 되었어요",
+        "MessageKR": "就由我来负责阿里乌斯的巡逻了",
         "MessageJP": ""
     },
     {
@@ -227980,7 +227980,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "순찰?",
+        "MessageKR": "巡逻？",
         "MessageJP": ""
     },
     {
@@ -227996,7 +227996,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "네",
+        "MessageKR": "是的",
         "MessageJP": ""
     },
     {
@@ -228012,7 +228012,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그렇게 되었다고만 알아주세요",
+        "MessageKR": "总之就是来告知一下您",
         "MessageJP": ""
     },
     {
@@ -228028,7 +228028,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그렇구만.",
+        "MessageKR": "这样啊",
         "MessageJP": ""
     },
     {
@@ -228044,7 +228044,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그렇다면 이렇게 인연이 통했으니",
+        "MessageKR": "既然我们这么有缘分",
         "MessageJP": ""
     },
     {
@@ -228060,7 +228060,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아리우스에 한번 들러야겠네!",
+        "MessageKR": "是该去一趟阿里乌斯了！",
         "MessageJP": ""
     },
     {
@@ -228076,7 +228076,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "네?",
+        "MessageKR": "啊？",
         "MessageJP": ""
     },
     {
@@ -228092,7 +228092,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그건 도대체 무슨 논리인가요?",
+        "MessageKR": "这种结论是从哪里冒出来的？",
         "MessageJP": ""
     },
     {
@@ -228108,7 +228108,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "안녕하세요 선생님",
+        "MessageKR": "您好，老师",
         "MessageJP": ""
     },
     {
@@ -228124,7 +228124,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "드디어 스바루가 당번으로 오는구나!",
+        "MessageKR": "昴终于来值日了！",
         "MessageJP": ""
     },
     {
@@ -228140,7 +228140,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그러게 말이에요",
+        "MessageKR": "是啊",
         "MessageJP": ""
     },
     {
@@ -228156,7 +228156,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "샬레의 당번에 대해서는",
+        "MessageKR": "沙勒的值日员工作",
         "MessageJP": ""
     },
     {
@@ -228172,7 +228172,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "여러 가지로 조사해 보았습니다",
+        "MessageKR": "我从各个方面都仔细调查过了",
         "MessageJP": ""
     },
     {
@@ -228188,7 +228188,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그러니까 저는 준비 만전이에요",
+        "MessageKR": "所以我已经完全准备好了",
         "MessageJP": ""
     },
     {
@@ -228204,7 +228204,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "긴장돼?",
+        "MessageKR": "紧张吗？",
         "MessageJP": ""
     },
     {
@@ -228220,7 +228220,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "전혀요",
+        "MessageKR": "完全没有",
         "MessageJP": ""
     },
     {
@@ -228236,7 +228236,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "절대로요",
+        "MessageKR": "绝对没有",
         "MessageJP": ""
     },
     {
@@ -228252,7 +228252,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "제가 그럴 리 없잖습니까",
+        "MessageKR": "我怎么可能会紧张",
         "MessageJP": ""
     },
     {
@@ -228268,7 +228268,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "저를 뭐로 보시는 건가요",
+        "MessageKR": "您把我当成什么人了？",
         "MessageJP": ""
     },
     {
@@ -228284,7 +228284,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그렇구나~",
+        "MessageKR": "这样啊~",
         "MessageJP": ""
     },
     {
@@ -228300,7 +228300,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그런 걸로 할게~",
+        "MessageKR": "那就当是那样吧~",
         "MessageJP": ""
     },
     {
@@ -228316,7 +228316,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "선생님……?",
+        "MessageKR": "老师……？",
         "MessageJP": ""
     },
     {
@@ -228332,7 +228332,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "학교 방침이라고 해야 할까요",
+        "MessageKR": "应该算是学院的方针吧？",
         "MessageJP": ""
     },
     {
@@ -228348,7 +228348,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "아르바이트를 하게 되었습니다",
+        "MessageKR": "我开始打工了",
         "MessageJP": ""
     },
     {
@@ -228364,7 +228364,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "스바루의 아르바이트?!",
+        "MessageKR": "阿昴去打工了？！",
         "MessageJP": ""
     },
     {
@@ -228380,7 +228380,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "너무 호들갑 떨지 마세요",
+        "MessageKR": "别这么大惊小怪……",
         "MessageJP": ""
     },
     {
@@ -228396,7 +228396,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "부담스럽다니까요",
+        "MessageKR": "都说这样会让我有压力了",
         "MessageJP": ""
     },
     {
@@ -228412,7 +228412,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "할 일을 한 것뿐인데 추가 수당을 주네요",
+        "MessageKR": "我只是做了该做的事，却给我发了额外的奖金",
         "MessageJP": ""
     },
     {
@@ -228428,7 +228428,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "바깥이란 알다가도 모르겠어요……",
+        "MessageKR": "外面的事情真是难懂……",
         "MessageJP": ""
     },
     {
@@ -228444,7 +228444,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "할 일을 하는 사람조차도 귀하기 때문 아닐까……",
+        "MessageKR": "也许是因为能做好分内之事就已经很难得了……",
         "MessageJP": ""
     },
     {
@@ -228460,7 +228460,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "……세상이 그러고도 돌아가요?",
+        "MessageKR": "……世界竟然这样还能照常运转吗？",
         "MessageJP": ""
     },
     {
@@ -228476,7 +228476,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "………의외로?",
+        "MessageKR": "……意外地，还真行？",
         "MessageJP": ""
     },
     {
@@ -228492,7 +228492,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "삶에 대한 믿음을 좀 주세요……",
+        "MessageKR": "请多少给我留点对人世的信心吧……",
         "MessageJP": ""
     },
     {
@@ -228508,7 +228508,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "안녕하세요 선생님",
+        "MessageKR": "您好，老师",
         "MessageJP": ""
     },
     {
@@ -228524,7 +228524,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "오늘은 공휴일인데 쉬시나요?",
+        "MessageKR": "今天是公休日了，您休息吗？",
         "MessageJP": ""
     },
     {
@@ -228540,7 +228540,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다행히 어제 야근을 해 둬서……",
+        "MessageKR": "幸好昨天加班了……",
         "MessageJP": ""
     },
     {
@@ -228556,7 +228556,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "오늘은 쉴 수 있어……",
+        "MessageKR": "今天可以休息……",
         "MessageJP": ""
     },
     {
@@ -228572,7 +228572,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "어른은 일을 끝내지 않으면 쉴 수도 없는 거군요……",
+        "MessageKR": "原来大人不完成工作就不能休息啊……",
         "MessageJP": ""
     },
     {
@@ -228588,7 +228588,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "응애 나도 어린이 될래",
+        "MessageKR": "嘤嘤嘤，我也要当小孩子",
         "MessageJP": ""
     },
     {
@@ -228604,7 +228604,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "스바루 선배 간식 줘요",
+        "MessageKR": "昴前辈，给我零食吃嘛",
         "MessageJP": ""
     },
     {
@@ -228620,7 +228620,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "남사스럽게 무슨 말씀이세요!",
+        "MessageKR": "您说这种话也不嫌丢人！",
         "MessageJP": ""
     },
     {
@@ -228636,7 +228636,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "하여간에 정말이지……",
+        "MessageKR": "真是的……总之呢",
         "MessageJP": ""
     },
     {
@@ -228652,7 +228652,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "예전 아르바이트 추가 수당 덕분에",
+        "MessageKR": "多亏之前兼职给的奖金",
         "MessageJP": ""
     },
     {
@@ -228668,7 +228668,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "약간 돈이 생겼어요",
+        "MessageKR": "现在我有了点钱",
         "MessageJP": ""
     },
     {
@@ -228684,7 +228684,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그런데 이걸로 뭘 해야 할지 모르겠네요",
+        "MessageKR": "但我又不知道该拿来做什么",
         "MessageJP": ""
     },
     {
@@ -228700,7 +228700,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "뭔가 하고 싶은 거나 사고 싶은 거 없어?",
+        "MessageKR": "有没有什么想做的事情，或者想买的东西？",
         "MessageJP": ""
     },
     {
@@ -228716,7 +228716,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "네?",
+        "MessageKR": "啊？",
         "MessageJP": ""
     },
     {
@@ -228732,7 +228732,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "어",
+        "MessageKR": "呃",
         "MessageJP": ""
     },
     {
@@ -228748,7 +228748,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "음",
+        "MessageKR": "唔",
         "MessageJP": ""
     },
     {
@@ -228764,7 +228764,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그게",
+        "MessageKR": "要说的话",
         "MessageJP": ""
     },
     {
@@ -228780,7 +228780,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "없지는",
+        "MessageKR": "倒也不是",
         "MessageJP": ""
     },
     {
@@ -228796,7 +228796,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "않은데요",
+        "MessageKR": "没有啦",
         "MessageJP": ""
     },
     {
@@ -228812,7 +228812,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "저녁 바람을 너무 맞았더니",
+        "MessageKR": "晚风吹得太久了",
         "MessageJP": ""
     },
     {
@@ -228828,7 +228828,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "뭔가 으슬으슬하네요",
+        "MessageKR": "感觉身上凉飕飕的",
         "MessageJP": ""
     },
     {
@@ -228844,7 +228844,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "책임져 주세요",
+        "MessageKR": "您可得负起责任来",
         "MessageJP": ""
     },
     {
@@ -228860,7 +228860,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "……어떻게 책임지면 되나요……?",
+        "MessageKR": "……要怎么负责呢……？",
         "MessageJP": ""
     },
     {
@@ -228876,7 +228876,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "농담이에요",
+        "MessageKR": "开玩笑的",
         "MessageJP": ""
     },
     {
@@ -228892,7 +228892,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그 대신",
+        "MessageKR": "作为交换",
         "MessageJP": ""
     },
     {
@@ -228908,7 +228908,7 @@
         "FeedbackTimeMillisec": 1500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "다음에도 같이 쇼핑 가 주세요",
+        "MessageKR": "下次也请和我一起去购物吧",
         "MessageJP": ""
     },
     {
@@ -228924,7 +228924,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그때는 다른 곡을 연습해 올 테니까요",
+        "MessageKR": "到时候我会练好新的曲子来的",
         "MessageJP": ""
     },
     {
@@ -228940,7 +228940,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "안녕하세요 선생님",
+        "MessageKR": "您好，老师",
         "MessageJP": ""
     },
     {
@@ -228956,7 +228956,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "순찰 중 인사드립니다",
+        "MessageKR": "我正在巡逻，向您问好",
         "MessageJP": ""
     },
     {
@@ -228972,7 +228972,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "오늘도 순찰?",
+        "MessageKR": "今天也要巡逻？",
         "MessageJP": ""
     },
     {
@@ -228988,7 +228988,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그렇죠 중요한 일이니까요",
+        "MessageKR": "是啊，因为这很重要嘛",
         "MessageJP": ""
     },
     {
@@ -229004,7 +229004,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그리고 순찰하면서 만나는 후배들에게",
+        "MessageKR": "而且，在巡逻时遇到后辈的话",
         "MessageJP": ""
     },
     {
@@ -229020,7 +229020,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "이것저것 챙겨 주기도 해야 하고요",
+        "MessageKR": "也都得关照一下",
         "MessageJP": ""
     },
     {
@@ -229036,7 +229036,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "스바루를 위해서는?",
+        "MessageKR": "那昴自己呢？",
         "MessageJP": ""
     },
     {
@@ -229052,7 +229052,7 @@
         "FeedbackTimeMillisec": 500,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "네?",
+        "MessageKR": "啊？",
         "MessageJP": ""
     },
     {
@@ -229068,7 +229068,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "그런 건 그다지 생각해 본 적 없는데요",
+        "MessageKR": "这个嘛，我倒还真没怎么想过",
         "MessageJP": ""
     },
     {
@@ -229084,7 +229084,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "생각해 봤는데요",
+        "MessageKR": "我想了想",
         "MessageJP": ""
     },
     {
@@ -229100,7 +229100,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "헤비메탈을 하모니카로 불 수는 없을까요?",
+        "MessageKR": "口琴不能吹重金属吗？",
         "MessageJP": ""
     },
     {
@@ -229116,7 +229116,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "어…… 교사 된 입장으로서",
+        "MessageKR": "呃……作为老师",
         "MessageJP": ""
     },
     {
@@ -229132,7 +229132,7 @@
         "FeedbackTimeMillisec": 0,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "세상에 불가능한 일은 없다고 해야겠지만……",
+        "MessageKR": "虽然应该说世上没有不可能的事……",
         "MessageJP": ""
     },
     {
@@ -229148,7 +229148,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "지금 분명 불가능한 일은 없다고 하셨죠",
+        "MessageKR": "您说了，没有不可能的事，对吧",
         "MessageJP": ""
     },
     {
@@ -229164,7 +229164,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "좋아요 이것도 다 선생님 책임이니까",
+        "MessageKR": "好，那这就是老师的责任了",
         "MessageJP": ""
     },
     {
@@ -229180,7 +229180,7 @@
         "FeedbackTimeMillisec": 1000,
         "MessageType": "Text",
         "ImagePath": "",
-        "MessageKR": "언젠가 하모니카로 헤비메탈을 들려드리고 말 테니까요",
+        "MessageKR": "总有一天，我要用口琴吹出重金属乐给您听",
         "MessageJP": ""
     },
     {

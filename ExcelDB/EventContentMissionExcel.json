@@ -103797,5 +103797,1798 @@
         "ConditionRewardParcelType": [],
         "ConditionRewardParcelId": [],
         "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851001,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "Daily",
+        "Description": 1529974341,
+        "ResetType": "Daily",
+        "ToastDisplayType": "Always",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 1,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventFortuneGachaShop|851"
+        ],
+        "ChallengeStageShortcut": 0,
+        "CompleteConditionType": "Reset_FortuneGachaCount",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 1,
+        "CompleteConditionParameter": [
+            851
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            30000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851002,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "Daily",
+        "Description": 1529974341,
+        "ResetType": "Daily",
+        "ToastDisplayType": "Always",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 2,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventFortuneGachaShop|851"
+        ],
+        "ChallengeStageShortcut": 0,
+        "CompleteConditionType": "Reset_FortuneGachaCount",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 2,
+        "CompleteConditionParameter": [
+            851
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            40000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851003,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "Daily",
+        "Description": 1529974341,
+        "ResetType": "Daily",
+        "ToastDisplayType": "Always",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 3,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventFortuneGachaShop|851"
+        ],
+        "ChallengeStageShortcut": 0,
+        "CompleteConditionType": "Reset_FortuneGachaCount",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 3,
+        "CompleteConditionParameter": [
+            851
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            50000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851004,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventFixed",
+        "Description": 1016996239,
+        "ResetType": "Daily",
+        "ToastDisplayType": "Always",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 4,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventFortuneGachaShop|851"
+        ],
+        "ChallengeStageShortcut": 0,
+        "CompleteConditionType": "Reset_SelectedMissionFulfill",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 3,
+        "CompleteConditionParameter": [
+            851001,
+            0,
+            851002
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            3
+        ],
+        "MissionRewardAmount": [
+            50
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851005,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 538150987,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 1,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby"
+        ],
+        "ChallengeStageShortcut": 0,
+        "CompleteConditionType": "Reset_CompleteStage",
+        "IsCompleteExtensionTime": true,
+        "CompleteConditionCount": 25,
+        "CompleteConditionParameter": [
+            8511301,
+            0,
+            8511302,
+            0,
+            8511303,
+            0,
+            8511304,
+            0,
+            8511305,
+            0,
+            8511306,
+            0,
+            8511307,
+            0,
+            8511308,
+            0,
+            8511309,
+            0,
+            8511310,
+            0,
+            8512301,
+            0,
+            8512302,
+            0,
+            8512303
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Emblem"
+        ],
+        "MissionRewardParcelId": [
+            3000851
+        ],
+        "MissionRewardAmount": [
+            1
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851006,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 1529974341,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 2,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventFortuneGachaShop|851"
+        ],
+        "ChallengeStageShortcut": 0,
+        "CompleteConditionType": "Reset_FortuneGachaCount",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 20,
+        "CompleteConditionParameter": [
+            851
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            600000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851007,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 1529974341,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 3,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventFortuneGachaShop|851"
+        ],
+        "ChallengeStageShortcut": 0,
+        "CompleteConditionType": "Reset_FortuneGachaCount",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 40,
+        "CompleteConditionParameter": [
+            851
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            1000000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851008,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 4,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8512301"
+        ],
+        "ChallengeStageShortcut": 8512301,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            100000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851009,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 5,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8512302"
+        ],
+        "ChallengeStageShortcut": 8512302,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            100000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851010,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 6,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8512303"
+        ],
+        "ChallengeStageShortcut": 8512303,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            100000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851011,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 7,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8512304"
+        ],
+        "ChallengeStageShortcut": 8512304,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            100000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851012,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 8,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8512305"
+        ],
+        "ChallengeStageShortcut": 8512305,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851013,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 9,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8512306"
+        ],
+        "ChallengeStageShortcut": 8512306,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851014,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 10,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8512307"
+        ],
+        "ChallengeStageShortcut": 8512307,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851015,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 11,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8512308"
+        ],
+        "ChallengeStageShortcut": 8512308,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851016,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 12,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8512309"
+        ],
+        "ChallengeStageShortcut": 8512309,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            300000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851017,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 13,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8512310"
+        ],
+        "ChallengeStageShortcut": 8512310,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            300000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851018,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 14,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8512311"
+        ],
+        "ChallengeStageShortcut": 8512311,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            300000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851019,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 15,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8512312"
+        ],
+        "ChallengeStageShortcut": 8512312,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            300000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851020,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 16,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8513301"
+        ],
+        "ChallengeStageShortcut": 8513301,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 110,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            3
+        ],
+        "MissionRewardAmount": [
+            60
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851021,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 17,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8513302"
+        ],
+        "ChallengeStageShortcut": 8513302,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 100,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            3
+        ],
+        "MissionRewardAmount": [
+            60
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851022,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 18,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|8513303"
+        ],
+        "ChallengeStageShortcut": 8513303,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 120,
+        "CompleteConditionParameter": [
+            851,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            3
+        ],
+        "MissionRewardAmount": [
+            60
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 851023,
+        "EventContentId": 851,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 3481408333,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 19,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [],
+        "ChallengeStageShortcut": 0,
+        "CompleteConditionType": "Reset_CompleteMission",
+        "IsCompleteExtensionTime": true,
+        "CompleteConditionCount": 14,
+        "CompleteConditionParameter": [
+            851008,
+            0,
+            851009,
+            0,
+            851010,
+            0,
+            851011,
+            0,
+            851012,
+            0,
+            851013,
+            0,
+            851014,
+            0,
+            851015
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Item"
+        ],
+        "MissionRewardParcelId": [
+            9999
+        ],
+        "MissionRewardAmount": [
+            1
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839001,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 538150987,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 1,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby"
+        ],
+        "ChallengeStageShortcut": 0,
+        "CompleteConditionType": "Reset_CompleteStage",
+        "IsCompleteExtensionTime": true,
+        "CompleteConditionCount": 26,
+        "CompleteConditionParameter": [
+            108391301,
+            0,
+            108391302,
+            0,
+            108391303,
+            0,
+            108391304,
+            0,
+            108391305,
+            0,
+            108391306,
+            0,
+            108391307,
+            0,
+            108391308,
+            0,
+            108391309,
+            0,
+            108391310,
+            0,
+            108391311,
+            0,
+            108392301,
+            0,
+            108392302,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [
+            839001
+        ],
+        "CompleteConditionMissionCount": 1,
+        "MissionRewardParcelType": [
+            "Emblem"
+        ],
+        "MissionRewardParcelId": [
+            3000839
+        ],
+        "MissionRewardAmount": [
+            1
+        ],
+        "ConditionRewardParcelType": [
+            "Currency"
+        ],
+        "ConditionRewardParcelId": [
+            1
+        ],
+        "ConditionRewardAmount": [
+            30000
+        ]
+    },
+    {
+        "Id": 10839002,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 2,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108392301"
+        ],
+        "ChallengeStageShortcut": 108392301,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839003,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 3,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108392302"
+        ],
+        "ChallengeStageShortcut": 108392302,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839004,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 4,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108392303"
+        ],
+        "ChallengeStageShortcut": 108392303,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839005,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 5,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108392304"
+        ],
+        "ChallengeStageShortcut": 108392304,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839006,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 6,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108392305"
+        ],
+        "ChallengeStageShortcut": 108392305,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839007,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 7,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108392306"
+        ],
+        "ChallengeStageShortcut": 108392306,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839008,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 8,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108392307"
+        ],
+        "ChallengeStageShortcut": 108392307,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839009,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 9,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108392308"
+        ],
+        "ChallengeStageShortcut": 108392308,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839010,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 10,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108392309"
+        ],
+        "ChallengeStageShortcut": 108392309,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839011,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 11,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108392310"
+        ],
+        "ChallengeStageShortcut": 108392310,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839012,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 12,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108392311"
+        ],
+        "ChallengeStageShortcut": 108392311,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839013,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 13,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108392312"
+        ],
+        "ChallengeStageShortcut": 108392312,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 75,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            200000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839014,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 14,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108393301"
+        ],
+        "ChallengeStageShortcut": 108393301,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 130,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            800000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839015,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 15,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108393302"
+        ],
+        "ChallengeStageShortcut": 108393302,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 90,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            800000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839016,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 4026331692,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 16,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [
+            "UIEventLobby|108393303"
+        ],
+        "ChallengeStageShortcut": 108393303,
+        "CompleteConditionType": "Reset_ClearEventStageTimeLimitFromSecond",
+        "IsCompleteExtensionTime": false,
+        "CompleteConditionCount": 120,
+        "CompleteConditionParameter": [
+            10839,
+            0
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Currency"
+        ],
+        "MissionRewardParcelId": [
+            1
+        ],
+        "MissionRewardAmount": [
+            800000
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
+    },
+    {
+        "Id": 10839017,
+        "EventContentId": 10839,
+        "GroupId": 0,
+        "GroupName": "",
+        "Category": "EventAchievement",
+        "Description": 68024019,
+        "ResetType": "None_",
+        "ToastDisplayType": "Complete",
+        "ToastImagePath": "",
+        "ViewFlag": true,
+        "DisplayOrder": 17,
+        "PreMissionId": [],
+        "TargetGroup": "Normal",
+        "AccountLevel": 1,
+        "ShortcutUI": [],
+        "ChallengeStageShortcut": 0,
+        "CompleteConditionType": "Reset_CompleteMission",
+        "IsCompleteExtensionTime": true,
+        "CompleteConditionCount": 14,
+        "CompleteConditionParameter": [
+            10839002,
+            0,
+            10839003,
+            0,
+            10839004,
+            0,
+            10839005,
+            0,
+            10839006,
+            0,
+            10839007,
+            0,
+            10839008,
+            0,
+            10839009
+        ],
+        "CompleteConditionParameterTag": [],
+        "RewardIcon": "",
+        "CompleteConditionMissionId": [],
+        "CompleteConditionMissionCount": 0,
+        "MissionRewardParcelType": [
+            "Item"
+        ],
+        "MissionRewardParcelId": [
+            9999
+        ],
+        "MissionRewardAmount": [
+            1
+        ],
+        "ConditionRewardParcelType": [],
+        "ConditionRewardParcelId": [],
+        "ConditionRewardAmount": []
     }
 ]

@@ -141711,5 +141711,109 @@
         "Volume": [
             1.0
         ]
+    },
+    {
+        "UniqueId": 10902,
+        "Id": 1916395288,
+        "Nation": [
+            "All"
+        ],
+        "Path": [
+            "Audio/VOC_CN/CH0166/CH0166_Season_ChineseNewYear"
+        ],
+        "Volume": [
+            1.0
+        ]
+    },
+    {
+        "UniqueId": 10903,
+        "Id": 3201635351,
+        "Nation": [
+            "All"
+        ],
+        "Path": [
+            "Audio/VOC_CN/CH0166/CH0166_Season_MidAutumn"
+        ],
+        "Volume": [
+            1.0
+        ]
+    },
+    {
+        "UniqueId": 10904,
+        "Id": 380004291,
+        "Nation": [
+            "All"
+        ],
+        "Path": [
+            "Audio/VOC_CN/CH0325/CH0325_Season_ChineseNewYear"
+        ],
+        "Volume": [
+            1.0
+        ]
+    },
+    {
+        "UniqueId": 10905,
+        "Id": 175232172,
+        "Nation": [
+            "All"
+        ],
+        "Path": [
+            "Audio/VOC_CN/CH0325/CH0325_Season_MidAutumn"
+        ],
+        "Volume": [
+            1.0
+        ]
+    },
+    {
+        "UniqueId": 10906,
+        "Id": 2352583912,
+        "Nation": [
+            "All"
+        ],
+        "Path": [
+            "Audio/VOC_CN/CH0326/CH0326_Season_ChineseNewYear"
+        ],
+        "Volume": [
+            1.0
+        ]
+    },
+    {
+        "UniqueId": 10907,
+        "Id": 1661818981,
+        "Nation": [
+            "All"
+        ],
+        "Path": [
+            "Audio/VOC_CN/CH0326/CH0326_Season_MidAutumn"
+        ],
+        "Volume": [
+            1.0
+        ]
+    },
+    {
+        "UniqueId": 10908,
+        "Id": 1883814774,
+        "Nation": [
+            "All"
+        ],
+        "Path": [
+            "Audio/VOC_CN/CH0309/CH0309_Season_ChineseNewYear"
+        ],
+        "Volume": [
+            1.0
+        ]
+    },
+    {
+        "UniqueId": 10909,
+        "Id": 3260162687,
+        "Nation": [
+            "All"
+        ],
+        "Path": [
+            "Audio/VOC_CN/CH0309/CH0309_Season_MidAutumn"
+        ],
+        "Volume": [
+            1.0
+        ]
     }
 ]

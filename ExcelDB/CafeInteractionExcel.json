@@ -2826,8 +2826,8 @@
     {
         "CharacterId": 10130,
         "IgnoreIfUnobtained": true,
-        "IgnoreIfUnobtainedStartDate": "2025-10-21 11:00:00",
-        "IgnoreIfUnobtainedEndDate": "2025-11-12 10:59:59",
+        "IgnoreIfUnobtainedStartDate": "2026-12-17 14:00:00",
+        "IgnoreIfUnobtainedEndDate": "2026-12-31 13:59:59",
         "BubbleType": [
             "EmoticonNormal",
             "EmoticonFavorite",

@@ -462,5 +462,77 @@
         "RewardParcelType": "Item",
         "RewardParcelId": 10023,
         "RewardParcelAmount": 100
+    },
+    {
+        "ShopRecruitId": 5004820,
+        "RecruitSellectionShopId": 1901150,
+        "PickupCharacterId": 20051,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 20051,
+        "RewardParcelAmount": 100
+    },
+    {
+        "ShopRecruitId": 5004830,
+        "RecruitSellectionShopId": 1901150,
+        "PickupCharacterId": 10129,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10129,
+        "RewardParcelAmount": 100
+    },
+    {
+        "ShopRecruitId": 5004840,
+        "RecruitSellectionShopId": 1901150,
+        "PickupCharacterId": 20040,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 20040,
+        "RewardParcelAmount": 100
+    },
+    {
+        "ShopRecruitId": 5004850,
+        "RecruitSellectionShopId": 1901150,
+        "PickupCharacterId": 10107,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10107,
+        "RewardParcelAmount": 100
+    },
+    {
+        "ShopRecruitId": 5004870,
+        "RecruitSellectionShopId": 1901160,
+        "PickupCharacterId": 10130,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10130,
+        "RewardParcelAmount": 100
+    },
+    {
+        "ShopRecruitId": 5004880,
+        "RecruitSellectionShopId": 1901160,
+        "PickupCharacterId": 10073,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10073,
+        "RewardParcelAmount": 100
+    },
+    {
+        "ShopRecruitId": 5004890,
+        "RecruitSellectionShopId": 1901160,
+        "PickupCharacterId": 20028,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 20028,
+        "RewardParcelAmount": 100
+    },
+    {
+        "ShopRecruitId": 5004900,
+        "RecruitSellectionShopId": 1901160,
+        "PickupCharacterId": 10103,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 10103,
+        "RewardParcelAmount": 100
+    },
+    {
+        "ShopRecruitId": 5004910,
+        "RecruitSellectionShopId": 1901160,
+        "PickupCharacterId": 20038,
+        "RewardParcelType": "Item",
+        "RewardParcelId": 20038,
+        "RewardParcelAmount": 100
     }
 ]
